@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Godfrey Surfboards | Custom handshaped surfboards by Ken Godfrey, Gold Coast</title>
+<meta name="description" content="Custom surfboards, 100% hand-shaped by Ken Godfrey on the Gold Coast. Shaper to the big brands, big wave specialist, 50 years in the shaping bay. Speak directly to the shaper.">
+<meta name="theme-color" content="#0B1320">
+<meta property="og:title" content="Godfrey Surfboards">
+<meta property="og:description" content="Every Godfrey is 100% hand-shaped by Kenny. No machines, no production line. Speak directly to the shaper.">
+<meta property="og:type" content="website">
+<!-- [PLACEHOLDER] og:image: a 1200x630 WebP/JPG of Kenny in the bay or a finished board -->
+<link rel="preload" as="image" href="media/hero-barrel.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="media/hero-barrel-mobile.webp" media="(max-width:700px)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 120%27%3E%3Cpath d=%27M14 50 L86 10 Q94 6 94 15 L94 68 Q94 74 88 77 L16 116 Q8 120 8 111 L8 59 Q8 53 14 50Z%27 fill=%27%230A0A0A%27 stroke=%27%2362B5E5%27 stroke-width=%275%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Godfrey Surfboards","description":"Custom handshaped surfboards by Ken Godfrey","telephone":"+61404258724","address":{"@type":"PostalAddress","addressLocality":"Gold Coast","addressRegion":"QLD","addressCountry":"AU"},"sameAs":["https://www.facebook.com/godfreysurf"]}
+</script>
+<style>
+/* =====================================================================
+   GODFREY SURFBOARDS · v6  (v2, v3, v4 and v5 kept alongside)
+   v6: the closing GODFREY wordmark is shown in full, in colour (ice → gold gradient),
+   sized so it never clips at 360–1440px. The post-hero marquee keeps one row of big moving
+   board-type words; the second row of specs/slogans is removed (it sat next to the credibility
+   strip and nobody would read it). Hero → credibility strip → clean marquee → story.
+   v5 positioning (Kenny's own words, 3 Dec 2026): shaper to the big brands in the shops; shaper for a major Hawaiian
+   label in Australia (all the classic Hawaiian shapes); Big Wave Specialist; every Godfrey 100% hand-shaped.
+   NO BRAND IS NAMED on purpose: Kenny has not OK'd naming any brand. Keep it that way until he does.
+   v5 also adds: credibility strip after the hero, a clean Models grid (replaces the pinned side-scroll rack),
+   a "how ordering works" strip, two headlined review placeholders, and prices / product links in CONFIG.
+   v5 adds: Kenny's coloured boards as layered art (cut-outs: .art-layer / .bd, quiver strip,
+   drifting strip), the 9'9" Glider Malibu photos, and label fixes (ice-blue malibu length,
+   five-fin-box board, backyard photo, 9'9" Glider). Decorative art is aria-hidden, no badge;
+   per Brant (3 Dec 2026) no visible "pending" badges or wording on the page; approval notes are kept outside the page.
+   v4 adds: Big wave & Mexico, weekly video, reviews, ship-to estimate,
+   v4 adds: Big wave & Mexico, weekly video, reviews, ship-to estimate,
+   GHL order flow (webhook/form + fallbacks), print-on-demand merch.
+   EDIT POINTS: the SHIPPING table and CONFIG block at the top of the script.
+   Real ocean photography and footage over the v2 scroll experience.
+   Everything Kenny needs to swap is marked [PLACEHOLDER] in comments,
+   in visible text (yellow chips), or in the CONFIG block at the top of the script.
+   ===================================================================== */
+:root{
+  --sand:#EFE6D6; --sand2:#E5D8C2; --cream:#FBF7F0; --ocean:#0E4D64; --deep:#08303F; --sea:#1B6E86;
+  --ice:#62B5E5;            /* sampled from the blue outline on Kenny's G logo */
+  --sunset:#E8794A; --sun:#FFD9A8; --dusk:#1A2338; --night:#0B1320; --ink:#111214;
+  --fg:#111214; --bg:#EFE6D6;
+  --head:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(20px,5vw,64px);
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --vh:100vh;
+}
+@supports(height:100svh){:root{--vh:100svh}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{font-family:var(--body);color:var(--ink);background:var(--night);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%;height:auto}
+svg{display:block}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--cream);color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+
+/* Placeholder chip: anything Kenny must supply. Easy to spot, easy to delete. */
+.ph{display:inline;background:#FFE58A;color:#3B2F00;font-family:var(--body);font-size:.78em;font-weight:600;letter-spacing:0;text-transform:none;padding:.08em .4em;border-radius:.35em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-style:normal}
+
+/* ------------ wrapper carries the scroll colour shift ------------ */
+#page{position:relative;background:var(--bg);color:var(--fg);overflow-x:clip;isolation:isolate}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.055;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:flex;align-items:center;gap:.7em;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;opacity:.5}
+.h2{font-family:var(--head);font-weight:850;font-stretch:115%;font-size:clamp(2.3rem,6vw,5.2rem);line-height:.92;letter-spacing:-.035em;text-transform:uppercase;margin-top:18px;text-wrap:balance}
+.h2 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.01em;font-stretch:100%}
+.lead{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.7;max-width:34em;opacity:.86}
+.btn{--b:currentColor;display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:48px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid var(--b);cursor:pointer;background:transparent;transition:transform .35s var(--ease),background-color .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn .arr{transition:transform .35s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-light{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.btn-ink{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-sun{background:var(--sunset);color:#1a0d06;border-color:var(--sunset)}
+.slot{position:relative;display:grid;place-items:center;text-align:center;padding:18px;overflow:hidden;color:rgba(255,255,255,.7);font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;
+  background:linear-gradient(135deg,#0d2b38,#123e4f 55%,#0a2230)}
+.slot::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 10px,transparent 10px 20px)}
+.slot span{position:relative;max-width:22ch}
+.slot span b{display:block;color:#FFE58A;font-weight:700;letter-spacing:.18em;margin-bottom:6px;font-size:.62rem}
+.slot img,.slot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot.light{background:linear-gradient(135deg,#e6dac4,#d9c9ad);color:rgba(0,0,0,.55)}
+.slot.light::before{background:repeating-linear-gradient(135deg,rgba(0,0,0,.035) 0 10px,transparent 10px 20px)}
+.slot.light span b{color:#7a5d00}
+
+/* ------------ NAV ------------ */
+.nav{position:fixed;inset:0 0 auto 0;z-index:80;color:#fff;transition:background-color .4s,backdrop-filter .4s,color .4s,transform .45s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.nav.solid{background:rgba(11,19,32,.72);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+.nav.hide{transform:translateY(-100%)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:30px;height:34px;flex:none}
+.brand b{font-family:var(--head);font-weight:900;font-stretch:120%;letter-spacing:-.01em;font-size:1.15rem;line-height:1;text-transform:uppercase}
+.brand small{display:block;font-size:.52rem;letter-spacing:.34em;text-transform:uppercase;opacity:.75;margin-top:4px;font-weight:600}
+.nav-links{display:flex;gap:30px;font-size:.86rem;font-weight:500}
+.nav-links a{text-decoration:none;opacity:.82;position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav-links a:hover{opacity:1}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.nav .btn{min-height:42px;padding:9px 18px;font-size:.82rem}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:transparent;cursor:pointer;place-items:center}
+.menu-btn i{display:block;width:16px;height:1.5px;background:currentColor;margin:3px auto;transition:transform .3s}
+.menu-btn[aria-expanded="true"] i:first-child{transform:translateY(2.25px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] i:last-child{transform:translateY(-2.25px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:79;background:var(--night);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:90px var(--pad) 40px;gap:6px;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .6s var(--ease),visibility 0s .6s}
+.mobile-menu.open{clip-path:inset(0);visibility:visible;transition:clip-path .6s var(--ease)}
+.mobile-menu a{font-family:var(--head);font-weight:850;font-stretch:118%;text-transform:uppercase;font-size:clamp(2.4rem,11vw,4rem);line-height:1.08;text-decoration:none;letter-spacing:-.03em}
+.mobile-menu p{margin-top:28px;opacity:.7;font-size:.95rem}
+@media(max-width:900px){.nav-links{display:none}.menu-btn{display:grid}.nav .btn-nav{display:none}}
+
+/* ------------ 1. HERO (real inside-the-tube barrel) ------------
+   SWAP GUIDE — Brant may send a Muse reference. To swap the opening:
+   1. Replace only the contents of #heroMediaSwap (and the matching .hero-lip picture).
+   2. Set data-hero-mode to "barrel-still" | "barrel-video" | "muse".
+   3. Tune --hero-origin-x/y to the centre of the new tube opening, and
+      --hero-hole-w/h so the lip mask leaves that opening clear for GODFREY.
+   Keep #heroWord, #heroCopy, #heroBoard, #heroTag where they are.
+   ---------------------------------------------------------------- */
+.hero{position:relative;height:calc(var(--vh) * 2.9)}
+.stage{position:sticky;top:0;height:var(--vh);overflow:hidden;color:#fff;background:#041820;perspective:1600px}
+.hero-media-swap{
+  position:absolute;inset:0;z-index:0;overflow:hidden;perspective:1600px;
+  --hero-origin-x:36%; --hero-origin-y:54%; --hero-hole-w:54%; --hero-hole-h:52%;
+}
+.hero-barrel-wrap{
+  position:absolute;inset:-14%;
+  transform-origin:var(--hero-origin-x) var(--hero-origin-y);
+  will-change:transform;transform-style:preserve-3d;
+}
+.hero-media-swap img,.hero-media-swap video{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;
+  object-fit:cover;
+  object-position:var(--hero-origin-x) var(--hero-origin-y);
+}
+.hero-ocean-veil{opacity:.32;mix-blend-mode:soft-light;pointer-events:none;z-index:1}
+.hero-barrel-video{opacity:0;visibility:hidden;z-index:0;pointer-events:none}
+[data-hero-mode="barrel-video"] .hero-barrel-video{opacity:1;visibility:visible}
+[data-hero-mode="barrel-video"] .hero-barrel-still{opacity:0}
+[data-hero-mode="muse"] .hero-barrel-still,
+[data-hero-mode="muse"] .hero-ocean-veil,
+[data-hero-mode="muse"] .hero-barrel-video{display:none}
+.hero-lip{
+  position:absolute;inset:0;z-index:3;pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse var(--hero-hole-w) var(--hero-hole-h) at var(--hero-origin-x) var(--hero-origin-y), transparent 0 40%, #000 70%);
+          mask-image:radial-gradient(ellipse var(--hero-hole-w) var(--hero-hole-h) at var(--hero-origin-x) var(--hero-origin-y), transparent 0 40%, #000 70%);
+}
+.hero-vignette{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 60% at var(--hero-origin-x,36%) var(--hero-origin-y,54%), transparent 20%, rgba(4,12,20,.22) 58%, rgba(4,10,16,.7) 100%),
+    linear-gradient(180deg, rgba(4,10,16,.5) 0%, transparent 22%, transparent 72%, rgba(4,10,16,.45) 100%);
+}
+.hero-word{position:absolute;left:2%;right:28%;top:48%;transform:translateY(-50%);z-index:2;text-align:center;will-change:transform;pointer-events:none}
+.hero-word .wm{font-family:var(--head);font-weight:900;font-stretch:125%;font-size:clamp(3.1rem,14vw,14rem);line-height:.78;letter-spacing:-.045em;white-space:nowrap;color:#FBF7F0;display:inline-block;text-shadow:0 0 3px rgba(0,0,0,.85),0 2px 10px rgba(0,0,0,.7),0 18px 50px rgba(4,12,20,.55)}
+.hero-word .wm .tm{font-size:.16em;vertical-align:top;letter-spacing:0;margin-left:.1em;font-stretch:100%;font-weight:700}
+.hero-tag{position:absolute;left:0;right:0;top:calc(68px + 4vh);z-index:6;text-align:center;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;font-weight:600;padding:0 20px;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.hero-board{position:absolute;top:0;left:0;width:min(120vw,1500px);max-width:none;z-index:4;will-change:transform;filter:drop-shadow(0 40px 38px rgba(0,0,0,.42));visibility:hidden}
+.hero-copy{position:absolute;left:0;right:0;bottom:max(7vh,36px);z-index:6;display:flex;justify-content:center;padding:0 16px;opacity:0;visibility:hidden}
+.hero-copy .hcard{max-width:640px;width:100%;padding:24px clamp(18px,3vw,32px) 22px;border-radius:24px;background:rgba(8,32,44,.6);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);border:1px solid rgba(255,255,255,.16);text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.hero-copy blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.1}
+.hero-copy cite{display:block;font-style:normal;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.75;margin:10px 0 18px}
+.hero-copy .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hero-copy .btn{color:#fff;flex:1 1 200px;max-width:260px}
+.hero-copy .btn-light{color:var(--ink)}
+.hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:6;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;font-weight:600}
+.hint i{width:1.5px;height:38px;background:linear-gradient(currentColor,transparent);animation:hint 2.2s var(--ease) infinite;transform-origin:top}
+@keyframes hint{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#05080d;z-index:7;transition:transform 1.4s var(--ease) .2s}
+.bars::before{top:0}.bars::after{bottom:0}
+.loaded .bars::before{transform:translateY(-100%)}.loaded .bars::after{transform:translateY(100%)}
+.hero-progress{position:absolute;right:clamp(14px,3vw,36px);top:50%;transform:translateY(-50%);z-index:6;width:2px;height:90px;background:rgba(255,255,255,.22);border-radius:2px;overflow:hidden}
+.hero-progress span{display:block;width:100%;height:100%;background:#fff;transform:scaleY(0);transform-origin:top}
+@media(max-width:700px){
+  .hero-progress{display:none}
+  .hero-media-swap{--hero-origin-x:50%;--hero-origin-y:50%;--hero-hole-w:86%;--hero-hole-h:48%}
+  .hero-word{left:3%;right:3%;top:46%}
+}
+
+/* Real ocean beds behind later sections + Kenny photo labels */
+.process,.custom,.community{position:relative;isolation:isolate}
+.ocean-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.ocean-bg video,.ocean-bg img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:.4}
+.ocean-veil{position:absolute;inset:0}
+.process > .ocean-bg + .wrap,
+.custom > .ocean-bg + .wrap,
+.community > .wrap,
+.community > .site-footer{position:relative;z-index:1}
+.process .ocean-veil{background:linear-gradient(180deg,rgba(8,48,63,.55),rgba(8,48,63,.72))}
+.custom .ocean-veil{background:linear-gradient(180deg,rgba(11,19,32,.62),rgba(8,20,30,.8))}
+.community .ocean-veil{background:linear-gradient(180deg,rgba(11,19,32,.7),rgba(8,16,24,.88))}
+.pending-ok,.slot .pending-ok{position:absolute;left:auto;right:10px;top:10px;z-index:2;max-width:none;background:rgba(255,229,138,.92);color:#3B2F00;font-size:.55rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:5px;white-space:nowrap}
+.credits{font-size:.7rem;opacity:.45;margin-top:10px;max-width:62em;line-height:1.5}
+
+/* ------------ 2. MARQUEE ------------ */
+.marquee{padding:clamp(22px,4vw,40px) 0;overflow:hidden;border-block:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.mq{display:flex;width:max-content;will-change:transform}
+.mq span{font-family:var(--head);font-weight:850;font-stretch:120%;text-transform:uppercase;font-size:clamp(2rem,6vw,5rem);line-height:1.05;letter-spacing:-.03em;padding-right:.45em;white-space:nowrap;display:flex;align-items:center;gap:.45em}
+.mq span::after{content:"";width:.42em;height:.42em;background:var(--sunset);border-radius:50%;flex:none}
+.mq.two span{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;letter-spacing:-.01em;opacity:.8;font-size:clamp(1.5rem,3.6vw,3rem)}
+.mq.two span::after{background:var(--ice);width:.28em;height:.28em}
+
+/* ------------ 3. STORY ------------ */
+.story{padding:clamp(90px,12vw,170px) 0}
+.story-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:start}
+.story-photo{position:sticky;top:96px;border-radius:26px;aspect-ratio:4/5;filter:none;background:#1a0f10;overflow:hidden}
+.story-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center center}
+.story-photo .yr{position:absolute;left:18px;bottom:14px;font-family:var(--head);font-weight:900;font-size:clamp(3rem,8vw,6rem);color:rgba(255,255,255,.14);line-height:1}
+.fifty{display:flex;align-items:flex-end;gap:16px;margin:34px 0 8px}
+.fifty b{font-family:var(--head);font-weight:900;font-stretch:125%;font-size:clamp(6rem,17vw,13rem);line-height:.78;letter-spacing:-.06em;color:var(--sunset)}
+.fifty span{font-size:.8rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.5;padding-bottom:6px;max-width:12em}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.22;margin:36px 0 0;padding-left:22px;border-left:2px solid var(--sunset);max-width:22em}
+.quote footer{font-family:var(--body);font-style:normal;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-top:14px}
+.timeline{position:relative;padding-left:40px;margin-top:56px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:currentColor;opacity:.12}
+.tl-line{position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--sunset);transform-origin:top;transform:scaleY(0)}
+.tl-item{position:relative;padding-bottom:46px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-40px;top:9px;width:16px;height:16px;border-radius:50%;background:var(--sand);border:2px solid var(--sunset);transition:background-color .4s}
+.tl-item.on::before{background:var(--sunset)}
+.tl-item h3{font-family:var(--head);font-weight:850;font-stretch:115%;font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.02em;line-height:1;text-transform:uppercase}
+.tl-item p{line-height:1.7;max-width:32em;margin-top:8px;opacity:.85}
+.src{font-size:.7rem;opacity:.55;margin-top:6px;display:block}
+.src a{text-underline-offset:2px}
+@media(max-width:860px){.story-grid{grid-template-columns:1fr}.story-photo{position:relative;top:0;aspect-ratio:4/3}}
+
+/* ------------ 4. THE SHAPE ------------ */
+.shape{padding:clamp(80px,10vw,150px) 0}
+.shape-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px}
+.tab{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid color-mix(in srgb,currentColor 35%,transparent);background:transparent;cursor:pointer;font-weight:600;font-size:.86rem;transition:background-color .3s,color .3s,border-color .3s}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;max-width:480px}
+.specs div{border-top:2px solid currentColor;padding-top:10px}
+.specs b{font-family:var(--head);font-weight:850;font-stretch:110%;font-size:clamp(1.4rem,3vw,2rem);display:block;line-height:1.05}
+.specs small{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;opacity:.65;font-weight:600}
+.shape-note{margin-top:18px;font-size:.92rem;line-height:1.6;max-width:32em;opacity:.8;min-height:3.2em}
+.blueprint{position:relative;border-radius:26px;padding:clamp(14px,3vw,30px);background:
+  linear-gradient(color-mix(in srgb,currentColor 7%,transparent) 1px,transparent 1px) 0 0/24px 24px,
+  linear-gradient(90deg,color-mix(in srgb,currentColor 7%,transparent) 1px,transparent 1px) 0 0/24px 24px;
+  border:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.blueprint svg{width:100%;height:auto;max-height:78vh;overflow:visible}
+.blueprint .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.blueprint .ln.thin{stroke-width:1;opacity:.55}
+.blueprint .dim{fill:none;stroke:var(--sunset);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.blueprint text{font:600 13px var(--body);letter-spacing:.08em;fill:currentColor}
+.blueprint text.big{font:800 20px var(--head);letter-spacing:0;fill:var(--sunset)}
+.blueprint .stamp{position:absolute;right:18px;top:16px;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;opacity:.55;text-align:right;line-height:1.6}
+@media(max-width:860px){.shape-grid{grid-template-columns:1fr}.blueprint svg{max-height:70vh}}
+
+/* ------------ 5. PROCESS ------------ */
+.process{padding:clamp(70px,9vw,130px) 0}
+.proc-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
+.proc-pin{position:sticky;top:12vh;height:76vh;border-radius:26px;overflow:hidden;background:var(--deep)}
+.frame{position:absolute;inset:0;clip-path:inset(100% 0 0 0);transition:clip-path 1s var(--ease)}
+.frame.on{clip-path:inset(0)}
+.frame .slot{position:absolute;inset:0}
+.frame .num{position:absolute;left:22px;bottom:6px;font-family:var(--head);font-weight:900;font-stretch:125%;font-size:clamp(5rem,13vw,11rem);line-height:1;color:rgba(255,255,255,.16);pointer-events:none}
+.proc-dots{position:absolute;right:18px;top:18px;display:flex;gap:6px;z-index:2}
+.proc-dots i{width:22px;height:3px;border-radius:3px;background:rgba(255,255,255,.3);transition:background-color .4s}
+.proc-dots i.on{background:#fff}
+.step{min-height:76vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .5s}
+.step.on{opacity:1}
+.step .n{font-size:.72rem;font-weight:700;letter-spacing:.26em;color:var(--sunset)}
+.step h3{font-family:var(--head);font-weight:900;font-stretch:120%;text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(2.6rem,6vw,5rem);line-height:.9;margin:10px 0 16px}
+.step p{line-height:1.75;max-width:28em;opacity:.88}
+@media(max-width:860px){
+  .proc-grid{grid-template-columns:1fr;gap:0}
+  .proc-pin{top:76px;height:38vh;border-radius:20px;z-index:2;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+  .step{min-height:64vh;justify-content:flex-start;padding-top:6vh;opacity:.4}
+}
+
+/* ------------ 6. MODELS: see the v5 block at the end of the CSS ------------ */
+
+/* ------------ 7. BUILDER ------------ */
+.custom{padding:clamp(90px,11vw,160px) 0}
+.custom-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(30px,5vw,56px)}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+.preview{position:sticky;top:90px;border-radius:28px;padding:clamp(16px,2.4vw,28px);background:radial-gradient(110% 70% at 50% 35%,rgba(98,181,229,.16),rgba(255,255,255,0) 70%),rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:16px}
+.view-toggle{display:flex;gap:6px;align-self:center;background:rgba(255,255,255,.07);padding:4px;border-radius:999px}
+.view-toggle button{min-height:38px;padding:6px 16px;border-radius:999px;border:0;background:transparent;cursor:pointer;font-weight:600;font-size:.82rem}
+.view-toggle button[aria-pressed="true"]{background:var(--cream);color:var(--ink)}
+.board3d{height:min(58vh,520px);perspective:1400px;display:grid;place-items:center;cursor:grab;touch-action:pan-y}
+.board3d .flip{position:relative;height:100%;aspect-ratio:200/600;transform-style:preserve-3d;transition:transform .9s var(--ease)}
+.board3d .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.board3d .face svg{width:100%;height:100%;filter:drop-shadow(0 26px 26px rgba(0,0,0,.4))}
+.board3d .back{transform:rotateY(180deg)}
+.drag-hint{text-align:center;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;opacity:.5;font-weight:600}
+.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.rec div{background:rgba(255,255,255,.07);border-radius:14px;padding:12px 6px}
+.rec b{display:block;font-family:var(--head);font-weight:850;font-size:clamp(1.1rem,2.4vw,1.45rem);line-height:1.1}
+.rec small{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7;font-weight:600}
+.rec-note{font-size:.78rem;opacity:.7;text-align:center;line-height:1.5}
+.panel{border-radius:28px;padding:clamp(18px,2.6vw,30px);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);display:grid;gap:24px}
+.panel fieldset{border:0;min-width:0}
+.panel legend,.lbl{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;opacity:.8;margin-bottom:10px;display:flex;justify-content:space-between;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input,.swatch input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);cursor:pointer;font-weight:600;font-size:.86rem;transition:background-color .25s,color .25s,border-color .25s}
+.chip input:checked+span{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.chip input:focus-visible+span,.swatch input:focus-visible+span{outline:3px solid var(--ice);outline-offset:2px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch span{display:block;width:38px;height:38px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;transition:transform .2s}
+.swatch input:checked+span{outline:3px solid var(--sunset);outline-offset:2px;transform:scale(1.08)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.range input{width:100%;accent-color:var(--sunset);min-height:32px}
+.field{display:grid;gap:6px}
+.field label{font-size:.78rem;font-weight:600;opacity:.85}
+.field input,.field textarea{font-size:1rem;padding:13px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);width:100%;min-height:48px}
+.field textarea{resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:rgba(251,247,240,.5)}
+.panel .btn{width:100%}
+.form-status{font-size:.9rem;line-height:1.55;min-height:1.2em}
+.form-status pre{white-space:pre-wrap;font:inherit;font-size:.8rem;background:rgba(255,255,255,.06);padding:12px;border-radius:12px;margin-top:8px}
+.direct{font-size:.9rem;opacity:.85;text-align:center}
+.direct a{font-weight:700}
+@media(max-width:900px){.builder{grid-template-columns:1fr}.preview{position:relative;top:0}.board3d{height:min(48vh,420px)}}
+@media(max-width:460px){.two{grid-template-columns:1fr}}
+
+/* ------------ 8. SHOP ------------ */
+.shop{padding:clamp(90px,11vw,160px) 0}
+.shop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);margin-top:clamp(30px,5vw,56px)}
+.item{border-radius:22px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column}
+.item .art{aspect-ratio:1;position:relative;display:grid;place-items:center;overflow:hidden}
+.item .art svg{position:absolute;inset:12%;width:76%;height:76%;transition:opacity .5s,transform .7s var(--ease)}
+.item .art .bk{opacity:0;transform:scale(.96)}
+.item:hover .art .ft,.item.flipped .art .ft{opacity:0;transform:scale(1.04)}
+.item:hover .art .bk,.item.flipped .art .bk{opacity:1;transform:scale(1)}
+.item .flipbtn{position:absolute;right:10px;top:10px;min-height:34px;padding:4px 12px;border-radius:999px;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:.7rem;font-weight:600;cursor:pointer}
+.item .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.item .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.item h3{font-family:var(--head);font-weight:850;font-stretch:110%;text-transform:uppercase;font-size:1.1rem;letter-spacing:-.01em}
+.item .price{font-weight:700;font-size:.9rem}
+.sizes{display:flex;gap:6px;flex-wrap:wrap;border:0}
+.sizes label{position:relative}
+.sizes input{position:absolute;opacity:0;width:1px;height:1px}
+.sizes span{display:grid;place-items:center;min-width:40px;min-height:38px;padding:0 8px;border-radius:10px;border:1.5px solid rgba(255,255,255,.25);font-size:.78rem;font-weight:600;cursor:pointer}
+.sizes input:checked+span{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.sizes input:focus-visible+span{outline:3px solid var(--ice);outline-offset:2px}
+.item .btn{margin-top:auto;width:100%}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,calc(100% + 40px));visibility:hidden;z-index:120;background:var(--cream);color:var(--ink);padding:14px 20px;border-radius:14px;font-size:.9rem;font-weight:500;box-shadow:0 20px 50px rgba(0,0,0,.35);max-width:calc(100vw - 32px);transition:transform .5s var(--ease)}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.shop-grid{grid-template-columns:1fr}}
+
+/* ------------ 9. COMMUNITY + FOOTER ------------ */
+.community{padding:clamp(90px,11vw,150px) 0 0}
+.community-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:40px}
+.grid6 a{display:block;border-radius:16px;overflow:hidden;aspect-ratio:1;text-decoration:none}
+.grid6 a .slot{height:100%;transition:transform .7s var(--ease)}
+.grid6 a:hover .slot{transform:scale(1.04)}
+.grid6 a:nth-child(2),.grid6 a:nth-child(5){transform:translateY(24px)}
+@media(max-width:860px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}.grid6 a:nth-child(5){transform:none}.grid6 a:nth-child(2){transform:translateY(16px)}}
+.site-footer{padding:clamp(80px,10vw,130px) 0 30px;margin-top:clamp(60px,8vw,110px);border-top:1px solid rgba(255,255,255,.1)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+.site-footer h4{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sunset);margin-bottom:12px}
+.site-footer p,.site-footer li{line-height:1.8;font-size:.95rem;opacity:.85;list-style:none}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.giant{margin:clamp(36px,5.5vw,80px) 0 4px;padding:0 clamp(12px,3.6vw,40px);line-height:0;overflow:visible}
+.giant svg{display:block;width:100%;height:auto;overflow:visible;max-width:100%}
+.legal{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.78rem;opacity:.5;margin-top:24px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.foot-grid{grid-template-columns:1fr}}
+
+
+/* ------------ v4: BIG WAVE · MEXICO ------------ */
+.bigwave{position:relative;padding:clamp(90px,11vw,160px) 0}
+.bw-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:end;margin-bottom:clamp(26px,4vw,48px)}
+.bw-media{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:clamp(12px,2vw,22px)}
+.bw-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:16/10;margin:0;background:#06202b}
+.bw-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;max-width:none;object-fit:cover;will-change:transform}
+.bw-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,16,24,.25),transparent 35%,transparent 55%,rgba(4,16,24,.78));pointer-events:none}
+.bw-tag{position:absolute;left:18px;top:18px;z-index:2;background:var(--sunset);color:#1a0d06;font-family:var(--head);font-weight:900;font-stretch:120%;letter-spacing:.16em;font-size:.78rem;padding:9px 15px;border-radius:999px}
+.bw-photo figcaption{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;font-size:.78rem;line-height:1.5;color:#fff}
+.bw-photo figcaption small{display:block;opacity:.7;margin-top:6px}
+.bw-poster{position:relative;border-radius:26px;overflow:hidden;margin:0;background:#06202b;min-height:0}
+.bw-poster img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center top}
+.bw-poster figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:30px 14px 12px;font-size:.72rem;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75));color:#fff}
+.bw-lines{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.bw-lines li{border:1.5px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.bw-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);margin:clamp(26px,4vw,46px) 0}
+.bw-card{border-radius:22px;padding:clamp(20px,2.4vw,28px);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:12px}
+.bw-card .k{font-size:.64rem;letter-spacing:.24em;font-weight:700;color:var(--sunset);text-transform:uppercase}
+.bw-card h3{font-family:var(--head);font-weight:900;font-stretch:118%;text-transform:uppercase;font-size:clamp(1.5rem,2.4vw,2rem);line-height:.95;letter-spacing:-.02em}
+.bw-card p{line-height:1.6;opacity:.88;font-size:.95rem}
+.bw-card dl{display:grid;gap:4px;margin-top:auto;padding-top:8px;border-top:1px solid rgba(255,255,255,.12)}
+.bw-card dt{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;opacity:.6;font-weight:700;margin-top:6px}
+.bw-card dd{font-size:.88rem;margin:0}
+@media(max-width:900px){.bw-head{grid-template-columns:1fr}.bw-media{grid-template-columns:1fr}.bw-poster{aspect-ratio:4/5;max-height:540px}.bw-cards{grid-template-columns:1fr}}
+@media(max-width:520px){.bw-photo{aspect-ratio:4/5}}
+
+
+/* ------------ v5: BOARD ART (Kenny's coloured boards as decorative cut-outs) ------------ */
+.story,.shape,.bigwave,.reviews,.process{position:relative}
+.art-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
+.story>.wrap,.shape>.wrap,.bigwave>.wrap,.reviews>.wrap,.process>.wrap{position:relative;z-index:2}
+.bd{position:absolute;display:block;will-change:transform}
+.bd img{display:block;height:100%;width:auto;max-width:none;transform:rotate(var(--r,0deg));opacity:var(--o,1);
+  filter:drop-shadow(0 20px 24px rgba(0,0,0,.26))}
+.bd.ghost img{filter:none}
+/* story: yellow Glider deck, bottom-left (full colour, sits in empty gutter); ice-blue ghost behind the timeline */
+.bd.st-yellow{left:10px;bottom:-2%;height:min(720px,66vw);--r:-10deg}
+.bd.st-ice{right:-40px;top:20%;height:min(820px,86vw);--r:9deg;--o:.45}
+/* big wave: pale pin-tail ghost top right */
+.bd.bw-white{right:-90px;top:-70px;height:min(720px,86vw);--r:-17deg;--o:.17}
+/* the shape: ice-blue board bottom left, black carbon ghost top right */
+.bd.sh-ice{left:-30px;bottom:-60px;height:min(720px,80vw);--r:14deg;--o:.8}
+.bd.sh-black{right:-130px;top:-110px;height:min(700px,80vw);--r:-14deg;--o:.12}
+/* process: ice-blue ghost on the ocean */
+.bd.pr-ice{right:-40px;bottom:-40px;height:min(760px,86vw);--r:11deg;--o:.26}
+/* rack: black carbon ghost drifting behind the cards */
+/* reviews: yellow Glider deck accent, top right; ice-blue ghost left */
+.bd.rv-yellow{right:-30px;top:-20px;height:min(600px,70vw);--r:21deg;--o:.8}
+.bd.rv-ice{left:-70px;bottom:-70px;height:min(640px,80vw);--r:-16deg;--o:.55}
+@media(max-width:860px){
+  .bd.st-yellow{left:auto;right:-60px;bottom:10%;height:560px;--o:.55}
+  .bd.st-ice{right:auto;left:-100px;top:14%;height:640px;--o:.38}
+  .bd.rv-yellow{right:-60px;--o:.5}
+  .bd.rv-ice{--o:.4}
+  .bd.sh-ice{left:auto;right:-70px;bottom:-30px;height:520px;--o:.55}
+  .bd.sh-black{display:none}
+  .bd.bw-white{--o:.2}
+  .bd.pr-ice{right:-90px;--o:.3}
+}
+
+/* quiver strip: all five boards standing, rising on scroll (decorative, no text) */
+.quiver{position:relative;height:clamp(250px,34vw,470px);overflow:hidden;pointer-events:none}
+.quiver::before{content:"";position:absolute;left:50%;top:-30%;width:90%;height:120%;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(98,181,229,.20),rgba(98,181,229,0));z-index:0}
+.quiver::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:3;
+  background:linear-gradient(180deg,rgba(8,48,63,0),#08303F)}
+.quiver .qrow{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-start;gap:clamp(8px,4.2vw,70px);z-index:2}
+.quiver .bd{position:relative;flex:none;height:calc(var(--k,1.5) * 100%);margin-top:var(--mt,0)}
+.quiver .bd img{filter:drop-shadow(0 18px 22px rgba(0,0,0,.4)) drop-shadow(0 0 1px rgba(255,255,255,.55))}
+/* drifting strip: boards laid flat, sliding sideways on scroll */
+.drift{position:relative;height:clamp(150px,22vw,290px);overflow:hidden;pointer-events:none}
+.drift .drow{position:absolute;left:0;top:50%;display:flex;align-items:center;gap:clamp(34px,7vw,120px);width:max-content;transform:translateY(-50%);padding-left:4vw}
+.drift .flat{--L:clamp(210px,27vw,400px);position:relative;flex:none;width:var(--L);height:calc(var(--L) * var(--ar))}
+.drift .flat img{position:absolute;left:50%;top:50%;width:calc(var(--L) * var(--ar));height:var(--L);max-width:none;
+  transform:translate(-50%,-50%) rotate(var(--r,90deg));filter:drop-shadow(0 16px 18px rgba(0,0,0,.45)) drop-shadow(0 0 1px rgba(255,255,255,.5))}
+.drift::before,.drift::after{content:"";position:absolute;top:0;bottom:0;width:12%;z-index:2}
+.drift::before{left:0;background:linear-gradient(90deg,#0B1320,rgba(11,19,32,0))}
+.drift::after{right:0;background:linear-gradient(270deg,#0B1320,rgba(11,19,32,0))}
+.quiver .bd,.drift .flat{will-change:transform}
+@media(max-width:600px){.quiver .bd{--k:1.42}.quiver .qrow{gap:5px}}
+
+/* v5 copy: positioning lines */
+.hero-tag .ht-main{display:block}
+.hero-tag .ht-claim{display:block;margin:12px auto 0;max-width:44em;font-size:clamp(.9rem,1.5vw,1.12rem);letter-spacing:.02em;text-transform:none;font-weight:600;line-height:1.45;
+  text-shadow:0 1px 3px rgba(0,0,0,.85),0 2px 18px rgba(0,0,0,.8)}
+.hero-tag::before{content:"";position:absolute;left:0;right:0;top:-40px;bottom:-30px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(5,16,26,0),rgba(5,16,26,.5) 28%,rgba(5,16,26,.4) 68%,rgba(5,16,26,0))}
+.hero-copy .hc-claim{font-size:.8rem;line-height:1.5;margin:0 auto 16px;max-width:34em;opacity:.95}
+.hero-copy .hc-claim b{font-weight:800}
+.claims{list-style:none;margin:26px 0 0;display:grid;gap:10px;max-width:30em}
+.claims li{font-family:var(--head);font-weight:800;font-stretch:108%;font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.2;letter-spacing:-.01em;padding-left:18px;border-left:3px solid var(--sunset)}
+.claims li b{font-weight:900}
+
+/* v5: prices, repair line, compact shop strip */
+.reviews ~ .custom .repair-line,.repair-line{margin-top:6px}
+.shop{padding:clamp(40px,5vw,64px) 0}
+.shop .h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.shop .item{flex-direction:row;border-radius:16px;align-items:stretch}
+.shop .item .art{aspect-ratio:auto;width:104px;min-height:104px;flex:none}
+.shop .item .flipbtn{right:4px;top:auto;bottom:4px;min-height:26px;padding:2px 9px;font-size:.62rem}
+.shop .item .body{padding:12px 12px 12px;gap:8px;min-width:0}
+.shop .item h3{font-size:.9rem}
+.shop .item .price{font-size:.74rem;opacity:.85}
+.shop .item .top{flex-direction:column;gap:2px;align-items:flex-start}
+.shop .sizes span{min-width:32px;min-height:30px;font-size:.68rem;border-radius:8px}
+.shop .item .btn{min-height:38px;padding:0 14px;font-size:.78rem;width:auto;align-self:flex-start}
+.shop-note{font-size:.72rem;margin-top:12px}
+@media(max-width:1000px){.shop-grid{grid-template-columns:1fr}}
+
+/* ------------ v4: WEEKLY VIDEO ------------ */
+.weekly{padding:clamp(90px,11vw,160px) 0}
+.weekly-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.player{position:relative;aspect-ratio:16/9;border-radius:26px;overflow:hidden;background:#050b12;margin-top:clamp(26px,4vw,46px);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.player img,.player video,.player iframe{position:absolute;inset:0;width:100%;height:100%;max-width:none;border:0;object-fit:cover}
+.player::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.7));pointer-events:none;z-index:1}
+.player.playing::after{display:none}
+.player .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:clamp(64px,9vw,96px);aspect-ratio:1;border-radius:50%;border:0;background:var(--cream);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.4);transition:transform .35s var(--ease)}
+.player .play:hover{transform:translate(-50%,-50%) scale(1.06)}
+.player .play svg{width:34%;height:34%;margin-left:8%}
+.player .p-cap{position:absolute;left:clamp(14px,2.4vw,26px);right:clamp(14px,2.4vw,26px);bottom:clamp(12px,2vw,22px);z-index:2;color:#fff}
+.player .p-cap b{display:block;font-family:var(--head);font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:clamp(1.1rem,2.6vw,2rem);line-height:1}
+.player .p-cap small{display:block;margin-top:6px;font-size:.75rem;opacity:.85}
+.vtiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.6vw,18px);margin-top:clamp(10px,1.6vw,18px)}
+.vtile{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:0;padding:0;background:#050b12;color:#fff;cursor:pointer;text-align:left;font:inherit}
+.vtile img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:.75;transition:transform .7s var(--ease),opacity .4s}
+.vtile:hover img{transform:scale(1.05);opacity:.95}
+.vtile .wk{position:absolute;left:10px;right:10px;bottom:8px;z-index:2;font-weight:700;font-size:.78rem;line-height:1.25;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.vtile .mini-play{position:absolute;right:10px;top:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(251,247,240,.92);color:var(--ink);display:grid;place-items:center}
+.vtile .mini-play svg{width:12px;height:12px;margin-left:2px}
+.weekly-note{font-size:.75rem;opacity:.6;margin-top:12px}
+@media(max-width:600px){.vtile .wk{font-size:.62rem}.vtile .mini-play{width:24px;height:24px}}
+
+/* ------------ v4: REVIEWS ------------ */
+.reviews{padding:clamp(90px,11vw,160px) 0}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:clamp(24px,4vw,44px) 0}
+.trust div{border-top:2px solid currentColor;padding-top:12px}
+.trust b{display:block;font-family:var(--head);font-weight:900;font-stretch:118%;font-size:clamp(1.4rem,3vw,2.4rem);line-height:1;text-transform:uppercase;letter-spacing:-.02em}
+.trust small{display:block;margin-top:6px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7;font-weight:600}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,22px)}
+.review{border-radius:22px;background:rgba(255,255,255,.45);border:1px solid rgba(0,0,0,.1);overflow:hidden;display:flex;flex-direction:column;margin:0}
+.review .slot{aspect-ratio:4/3}
+.review blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,1.8vw,1.45rem);line-height:1.25;padding:20px 20px 0;flex:1}
+.review figcaption{padding:14px 20px 20px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.85}
+.reviews-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:clamp(24px,3vw,36px)}
+.reviews-cta p{font-size:.85rem;opacity:.75;max-width:36em}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.rgrid{grid-template-columns:1fr}}
+
+/* ------------ v4: ORDER FLOW + SHIPPING ------------ */
+.field select{font-size:1rem;padding:12px 40px 12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FBF7F0' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;width:100%;min-height:48px;-webkit-appearance:none;appearance:none;color:inherit}
+.field select option,.field select optgroup{color:#111214;background:#fff}
+.ship{border-radius:18px;padding:16px 18px;background:rgba(98,181,229,.1);border:1px solid rgba(98,181,229,.38);display:grid;gap:6px}
+.ship-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.ship-zone{font-size:.82rem;font-weight:600;opacity:.92}
+.ship-cost{font-family:var(--head);font-weight:900;font-stretch:110%;font-size:clamp(1.3rem,2.4vw,1.6rem);line-height:1.1}
+.ship-days{font-size:.88rem}
+.ship-fx{font-size:.75rem;opacity:.7}
+.ship-note{font-size:.75rem;opacity:.8;line-height:1.5}
+.ship-badge{display:inline-block;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:#FFE58A;color:#3B2F00;border-radius:5px;padding:2px 6px;margin-right:6px;vertical-align:middle}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.8rem;line-height:1.5;opacity:.9;cursor:pointer}
+.consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--sunset);flex:none}
+.order-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.order-actions .btn{width:auto!important;min-height:42px;padding:9px 16px;font-size:.85rem}
+.form-status strong{display:block;font-size:1.05rem;margin-bottom:4px}
+
+/* ------------ v4: MERCH (print on demand) ------------ */
+.item .art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;transition:opacity .5s,transform .7s var(--ease)}
+.item .art .mock{position:absolute;left:10px;top:10px;z-index:2;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:rgba(0,0,0,.5);color:#fff;padding:4px 8px;border-radius:6px}
+.item .art{cursor:pointer}
+.shop-note{font-size:.8rem;opacity:.7;margin-top:18px;max-width:46em;line-height:1.6}
+
+/* reveal helper (JS adds), always visible without JS */
+.js .rv{opacity:0;transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+  .hero{height:auto}
+  .stage{position:relative;height:var(--vh)}
+  .bars::before,.bars::after{display:none}
+  .proc-pin{position:relative;top:0}
+  .hero-barrel-wrap{inset:0;transform:none!important}
+  .hero-ocean-veil,.ocean-bg video{display:none}
+  .hero-copy{opacity:1;visibility:visible}
+  .hero-word{transform:translateY(-50%)}
+}
+
+/* ------------ v5: CREDIBILITY STRIP (after the hero) ------------ */
+.cred{padding:clamp(34px,5vw,68px) 0 clamp(30px,4.5vw,56px)}
+.cred-lead{font-family:var(--serif);font-size:clamp(1.45rem,3.1vw,2.5rem);line-height:1.18;max-width:31em}
+.cred-lead b{font-family:var(--head);font-weight:900;font-stretch:118%;text-transform:uppercase;letter-spacing:-.02em;font-style:normal;display:block;font-size:.8em;margin-bottom:.2em}
+.cred-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px clamp(12px,2vw,28px);margin-top:clamp(22px,3.4vw,40px)}
+.cred-grid li{border-top:2px solid var(--ink);padding-top:12px}
+.cred-grid li.bigwave-pill{border-top-color:var(--sunset)}
+.cred-grid b{display:block;font-family:var(--head);font-weight:850;font-stretch:112%;font-size:clamp(.95rem,1.45vw,1.2rem);line-height:1.15;text-transform:uppercase;letter-spacing:-.01em}
+.cred-grid span{display:block;margin-top:6px;font-size:.84rem;line-height:1.45;opacity:.78}
+.cred-grid a{color:inherit;text-decoration:none;display:block}
+.cred-grid a:hover b{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.cred-grid{grid-template-columns:1fr 1fr}}
+
+/* shaper section: hand-shape paragraph */
+.handshape{margin-top:24px;max-width:34em;font-size:1rem;line-height:1.62}
+.handshape b{font-family:var(--head);font-weight:900;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em}
+.story .hs-cta{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* ------------ v5: MODELS GRID (clean grid of boards on plain backgrounds, one clear Order / Custom button per card) ------------ */
+.models{padding:clamp(72px,9vw,130px) 0 clamp(64px,8vw,110px)}
+.models-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,46px)}
+.models-head .lead{max-width:34em;font-size:1rem;line-height:1.6}
+.mgrid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.5vw,20px)}
+.mcard{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:var(--ink);transition:transform .45s var(--ease),box-shadow .45s}
+.mcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(0,0,0,.35)}
+.mphoto{position:relative;aspect-ratio:3/4.1;background:#F4F1EA;overflow:hidden}
+.mfig{position:absolute;left:10px;right:10px;top:clamp(34px,3.4vw,44px);bottom:20px;display:flex;justify-content:center;align-items:center}
+.mfig img,.mfig svg{display:block;height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(0,0,0,.2))}
+.mfig .m-alt{position:absolute;top:0;left:50%;transform:translateX(-50%);opacity:0;transition:opacity .45s}
+.mcard.has-alt:hover .m-main{opacity:0}.mcard.has-alt:hover .m-alt{opacity:1}
+.mphoto .m-main{transition:opacity .45s}
+.mtag{position:absolute;left:12px;top:12px;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--ink);color:var(--cream);padding:4px 8px;border-radius:999px}
+.mphoto .scale{position:absolute;left:0;right:0;bottom:5px;font-size:.5rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.5;text-align:center}
+.mbody{padding:14px 14px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.mbody h3{font-family:var(--head);font-weight:850;font-stretch:112%;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(1rem,1.5vw,1.3rem);line-height:1.02}
+.mspec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid rgba(0,0,0,.12)}
+.mspec div{padding:7px 0 7px 8px;border-left:1px solid rgba(0,0,0,.1)}
+.mspec div:first-child{border-left:0;padding-left:0}
+.mspec small{display:block;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55;font-weight:700}
+.mspec b{display:block;font-size:.84rem;font-weight:700;margin-top:2px;white-space:nowrap}
+.mspec b.ph{display:inline-block;font-size:.66rem;margin-top:3px}
+.mbody p{font-size:.8rem;line-height:1.45;opacity:.76}
+.mbody .rq{font-size:.74rem;font-weight:700;color:#7A2E0E}
+.mbody .btn{margin-top:auto;width:100%;min-height:44px;padding:10px 12px;font-size:.84rem}
+.mcard.mcustom{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.mcard.mcustom .mphoto{background:#1A2338}
+.mcard.mcustom .mfig{top:14px;flex-direction:column;text-align:center;gap:10px}
+.mcard.mcustom .plus{font-family:var(--head);font-weight:900;font-size:clamp(3rem,6vw,5rem);line-height:1;color:var(--ice)}
+.mcard.mcustom .mfig b{font-family:var(--head);font-weight:850;font-stretch:112%;text-transform:uppercase;font-size:1rem;letter-spacing:-.01em;max-width:9em}
+.mcard.mcustom .mspec{border-color:rgba(255,255,255,.2)}
+.mcard.mcustom .btn-light{color:var(--ink)}
+.msteps{list-style:none;counter-reset:ms;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px clamp(12px,2vw,28px);margin-top:clamp(30px,4.4vw,56px)}
+.msteps li{counter-increment:ms;border-top:2px solid var(--ink);padding-top:12px;font-size:.88rem;line-height:1.5}
+.msteps li::before{content:"0" counter(ms);display:block;font-family:var(--head);font-weight:900;font-size:1.7rem;line-height:1;margin-bottom:6px}
+.msteps b{font-family:var(--head);font-weight:850;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em}
+.models-foot{margin-top:clamp(22px,3vw,34px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;font-size:.92rem}
+.models-foot a.tl{font-weight:700;color:inherit;border-bottom:2px solid currentColor;text-decoration:none;padding-bottom:1px}
+@media(max-width:1000px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.msteps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.mspec b.ph{font-size:.56rem;padding:.05em .22em}.mbody{padding:12px 11px 13px}.mspec div{padding-left:6px}.mspec small{font-size:.5rem;letter-spacing:.1em}.mspec b{font-size:.78rem}.mtag{left:8px;top:8px;font-size:.52rem}}
+
+/* ------------ v5: REVIEW HEADLINES ------------ */
+.review .rhead{font-family:var(--head);font-weight:900;font-stretch:112%;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1.02;padding:24px 20px 0}
+.review .rhead + blockquote{padding-top:14px;font-size:clamp(1rem,1.4vw,1.15rem)}
+.review.empty-slot{border-style:dashed}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Logo mark. [PLACEHOLDER] This is a hand-drawn approximation of Kenny's G logo (from his Facebook profile picture).
+     Replace the <symbol> contents with his real vector logo file (SVG/AI/EPS) before launch. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="gmark" viewBox="0 0 100 120">
+      <path d="M14 50 L86 10 Q94 6 94 15 L94 68 Q94 74 88 77 L16 116 Q8 120 8 111 L8 59 Q8 53 14 50Z" fill="#0A0A0A" stroke="#62B5E5" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M76 36 L30 61 L30 86 L76 61 L76 53 L56 64" fill="none" stroke="#62B5E5" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M76 36 L30 61 L30 86 L76 61 L76 53 L56 64" fill="none" stroke="#FBF7F0" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Godfrey Surfboards, back to top">
+      <svg aria-hidden="true"><use href="#gmark"/></svg>
+      <span><b>Godfrey</b><small>Surfboards</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#story">The shaper</a><a href="#boards">Models</a><a href="#bigwave">Big wave</a><a href="#custom">Custom</a><a href="#videos">Videos</a><a href="#shop">Shop</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-nav" href="#custom">Order a board <span class="arr" aria-hidden="true">→</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#story">The shaper</a><a href="#boards">Models</a><a href="#bigwave">Big wave</a><a href="#custom">Custom</a><a href="#videos">Videos</a><a href="#shop">Shop</a><a href="#contact">Contact</a>
+  <p>Speak directly to the shaper: <a href="tel:+61404258724" style="font:inherit;text-decoration:underline">0404 258 724</a></p>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+
+<div id="page">
+<main id="main">
+
+<!-- ================= 1. INSIDE-THE-TUBE OPENING ================= -->
+<section class="hero" id="top" data-bg="#0B1320" data-fg="#FBF7F0" aria-label="Godfrey Surfboards">
+  <div class="stage bars" id="stage">
+
+    <!-- HERO MEDIA SWAP
+         data-hero-mode="barrel-still"  (default)  real inside-the-tube still + subtle ocean veil
+         data-hero-mode="barrel-video"  living barrel loop (stock surfer — atmosphere only)
+         data-hero-mode="muse"          drop Brant's Muse reference into #heroMuseSlot
+         To swap: replace #heroMediaSwap contents (and the matching .hero-lip <picture>),
+         then retune --hero-origin-x/y and --hero-hole-w/h so GODFREY sits in the opening
+         and the real lip covers the letters. -->
+    <div id="heroMediaSwap" class="hero-media-swap" data-hero-mode="barrel-still" aria-hidden="true">
+      <div class="hero-barrel-wrap" id="heroBarrelWrap">
+        <picture>
+          <source media="(max-width:700px)" srcset="media/hero-barrel-mobile.webp" type="image/webp">
+          <img class="hero-barrel-still" id="heroBarrelStill"
+               src="media/hero-barrel.webp"
+               alt=""
+               width="2400" height="1455"
+               fetchpriority="high" decoding="async">
+        </picture>
+        <!-- Soft moving water texture (Coverr ocean). Not a stock surfer. -->
+        <video class="hero-ocean-veil" id="heroOceanVeil" muted loop playsinline preload="none" poster="media/ocean-dark.webp">
+          <source src="media/ocean-loop.mp4" type="video/mp4">
+        </video>
+        <!-- Optional living barrel. Identifiable stock surfer — do not imply they ride a Godfrey.
+             Switch data-hero-mode="barrel-video" on #heroMediaSwap to show it. -->
+        <video class="hero-barrel-video" id="heroBarrelVideo" muted loop playsinline preload="none" poster="media/barrel-video-poster.webp">
+          <source src="media/hero-barrel-loop.webm" type="video/webm">
+          <source src="media/hero-barrel-loop.mp4" type="video/mp4">
+        </video>
+        <div id="heroMuseSlot" hidden><!-- Muse / later reference drops in here --></div>
+        <!-- Duplicate of the still, masked so the real lip / ceiling sit IN FRONT of GODFREY. -->
+        <div class="hero-lip">
+          <picture>
+            <source media="(max-width:700px)" srcset="media/hero-barrel-mobile.webp" type="image/webp">
+            <img src="media/hero-barrel.webp" alt="" width="2400" height="1455" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <p class="hero-tag" id="heroTag"><span class="ht-main">Handshaped custom surfboards · Gold Coast, QLD</span><span class="ht-claim">Shaper to the big brands you see in the shops. Shaper for a major Hawaiian label in Australia. Big Wave Specialist. Every Godfrey 100% hand-shaped by Kenny.</span></p>
+
+    <div class="hero-word" id="heroWord" aria-hidden="true"><div class="wm" id="wordmark">GODFREY</div></div>
+    <h1 class="sr-only">Godfrey Surfboards: custom surfboards handshaped by Ken Godfrey</h1>
+
+    <!-- Underside of a Godfrey board sweeping across. Drawn after his verified Sunset Beach model gun.
+         [PLACEHOLDER] Swap for a transparent WebP cut-out of a real Godfrey board bottom with his laminate logo. -->
+    <svg class="hero-board" id="heroBoard" viewBox="0 0 1500 360" role="img" aria-label="The underside of a Godfrey Sunset Beach model gun">
+      <defs>
+        <clipPath id="hbClip"><path id="hbPath" d="M10 180 C180 122 520 42 900 40 C1150 40 1380 112 1490 180 C1380 248 1150 320 900 320 C520 318 180 238 10 180Z"/></clipPath>
+        <linearGradient id="hbShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".42" stop-color="#fff" stop-opacity=".05"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+        <linearGradient id="hbTint" x1="0" x2="1"><stop offset="0" stop-color="#9ED3EE"/><stop offset=".5" stop-color="#BFE3F4"/><stop offset="1" stop-color="#A9D8EF"/></linearGradient>
+      </defs>
+      <use href="#hbPath" fill="url(#hbTint)"/>
+      <g clip-path="url(#hbClip)">
+        <path d="M200 180 C500 150 900 150 1350 180" fill="none" stroke="#000" stroke-opacity=".07" stroke-width="2"/>
+        <path d="M200 180 C500 210 900 210 1350 180" fill="none" stroke="#000" stroke-opacity=".07" stroke-width="2"/>
+        <rect width="1500" height="360" fill="url(#hbShade)"/>
+        <ellipse cx="820" cy="110" rx="520" ry="22" fill="#fff" opacity=".35"/>
+      </g>
+      <line x1="16" y1="180" x2="1484" y2="180" stroke="#7a5532" stroke-width="3.5" opacity=".75"/>
+      <!-- thruster fins near the pin tail -->
+      <path d="M120 180 L64 168 Q50 180 64 192Z" fill="#0A0A0A"/>
+      <path d="M215 132 L160 122 Q148 132 160 142Z" fill="#0A0A0A"/>
+      <path d="M215 228 L160 218 Q148 228 160 238Z" fill="#0A0A0A"/>
+      <!-- laminate -->
+      <use href="#gmark" x="560" y="112" width="110" height="132"/>
+      <text x="690" y="200" font-family="Archivo, sans-serif" font-weight="900" font-size="70" font-stretch="125%" letter-spacing="-2" fill="#0A0A0A">GODFREY</text>
+      <text x="694" y="232" font-family="Inter, sans-serif" font-weight="700" font-size="15" letter-spacing="5.5" fill="#0A0A0A" opacity=".8">HANDSHAPED · KEN GODFREY</text>
+      <text x="1010" y="290" font-family="Inter, sans-serif" font-weight="600" font-size="13" letter-spacing="3" fill="#0A0A0A" opacity=".5">SUNSET BEACH MODEL · 9'6" × 19⅞" × 3¼"</text>
+      <use href="#hbPath" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="3"/>
+    </svg>
+
+    <div class="hero-copy" id="heroCopy">
+      <div class="hcard">
+        <blockquote>“Order now and talk direct to the shaper.”</blockquote>
+        <cite>Ken Godfrey, on Facebook</cite>
+        <p class="hc-claim"><b>Every Godfrey is 100% hand-shaped by Kenny.</b> No machines, no production line. Nothing beats a hand-shape.</p>
+        <div class="row">
+          <a class="btn btn-light" href="#custom">Order a custom board <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="#boards">See the models</a>
+        </div>
+      </div>
+    </div>
+    <div class="hint" id="hint" aria-hidden="true">Scroll<i></i></div>
+    <div class="hero-progress" aria-hidden="true"><span id="heroProg"></span></div>
+  </div>
+</section>
+
+<!-- ================= v5. CREDIBILITY STRIP (Kenny's own words, 3 Dec 2026; no brand is named) ================= -->
+<section class="cred" id="cred" data-bg="#EFE6D6" data-fg="#111214" aria-label="Why Godfrey">
+  <div class="wrap">
+    <p class="cred-lead"><b>Nothing beats a <span style="white-space:nowrap">hand-shape.</span></b>Every Godfrey is 100% hand-shaped by Kenny. No machines, no production line.</p>
+    <ul class="cred-grid">
+      <li><b>Shaper to the big brands</b><span>Kenny shapes boards for big brands you see in the shops.</span></li>
+      <li><b>Shaper for a major Hawaiian label in Australia</b><span>All the classic Hawaiian shapes.</span></li>
+      <li class="bigwave-pill"><a href="#bigwave"><b>Big Wave Specialist</b><span>Guns tested worldwide, built for the big days.</span></a></li>
+      <li><a href="tel:+61404258724"><b>Speak directly to the shaper</b><span>Ring Kenny on 0404 258 724</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 2. KINETIC MARQUEE ================= -->
+<section class="marquee" data-bg="#EFE6D6" data-fg="#111214" aria-label="Board types">
+  <div class="mq" id="mq1"><span>Shortboards</span><span>Fish</span><span>Mid-lengths</span><span>Longboards</span><span>Step-ups</span><span>Guns</span><span>Big-wave guns</span><span>Mexico</span><span>Malibus</span></div>
+</section>
+
+<!-- ================= 3. STORY ================= -->
+<section class="story" id="story" data-bg="#EFE6D6" data-fg="#111214">
+  <div class="art-layer" aria-hidden="true"><span class="bd st-ice ghost" data-par="4"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async"></span><span class="bd st-yellow" data-par="7"><img src="media/art-yellow.webp" alt="" width="194" height="1000" loading="lazy" decoding="async"></span></div>
+  <div class="wrap story-grid">
+    <figure class="story-photo slot" id="storyPhoto">
+      <!-- From Kenny's emails, 2 Dec 2026. Pending his OK to publish. -->
+      <img src="media/kenny-45years-poster.webp" alt="Vintage Godfrey poster: a planer in the bay, 45 years’ experience in every board." width="1080" height="1069" loading="lazy" decoding="async">
+      
+      <figcaption class="yr" aria-hidden="true">1974</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">The shaper</p>
+      <h2 class="h2">A lifetime under the <em>shaping lights.</em></h2>
+      <ul class="claims rv" aria-label="What Kenny does">
+        <li>Shaper to the big brands you see in the shops.</li>
+        <li>Shaper for a major Hawaiian label in Australia, doing all the classic Hawaiian shapes.</li>
+        <li><b>Big Wave Specialist.</b></li>
+        <li><b>Every Godfrey is 100% hand-shaped by Kenny.</b> No machines, no production line.</li>
+      </ul>
+      <p class="handshape rv"><b>Nothing beats a hand-shape.</b> Plenty of good boards come off a machine, and that is a fair way to build them in numbers. A Godfrey is the other thing: one shaper, one board at a time, made for the person who is going to ride it, and you can speak directly to the shaper.</p>
+      <div class="hs-cta rv"><a class="btn btn-ink" href="tel:+61404258724">Speak directly to the shaper <span class="arr" aria-hidden="true">→</span></a><a class="btn" href="#boards">See the models</a></div>
+      <div class="fifty rv"><b id="fifty">50</b><span>years in the shaping bay, celebrated in 2024</span></div>
+      <blockquote class="quote rv">“A big thankyou to all my loyal customers who have been with me and supported me throughout the years.”
+        <footer>Ken Godfrey, May 2024</footer></blockquote>
+
+      <ol class="timeline" id="timeline">
+        <li class="tl-line" id="tlLine" aria-hidden="true"></li>
+        <li class="tl-item rv"><h3>1974 · The first board</h3>
+          <p>Kenny has been shaping since 1974 — the year on his wave logo, his “Ken Godfrey Since 1974” sticker, and the 45-year poster. <span class="ph">[PLACEHOLDER: Kenny's story of the first board he shaped, where and who for]</span></p></li>
+        <li class="tl-item rv"><h3>1982 · Cronulla</h3>
+          <p>Shaping in Cronulla for Fluid Motion Surfboards. <span class="ph">[PLACEHOLDER: a line from Kenny about the Cronulla days]</span></p>
+          <span class="src">Source: <a href="https://www.surfresearch.com.au/mf.html" rel="noopener">surfresearch.com.au archive</a></span></li>
+        <li class="tl-item rv"><h3>1990 · Cronulla Shaping Co.</h3>
+          <p>Shaping under the Cronulla Shaping Co. name. Old mates from Cronulla Point still order boards from him today.</p>
+          <span class="src">Source: <a href="https://www.surfresearch.com.au/mg.html" rel="noopener">surfresearch.com.au archive</a></span></li>
+        <li class="tl-item rv"><h3>2022 · Gold Coast</h3>
+          <p>Back on the Gold Coast, shaping boards for riders here and overseas.</p></li>
+        <li class="tl-item rv"><h3>2024 · Fifty years</h3>
+          <p>Fifty years in the shaping bay, and a thank-you to the customers who have been with him the whole way.</p></li>
+        <li class="tl-item rv"><h3>Today</h3>
+          <p>Still one shaper, still talking to every customer himself. His newest work is a high-performance Malibu with a Spiral Vee: vee the full length, with a deep double concave through two-thirds of the bottom.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= v5. QUIVER STRIP: Kenny's five coloured boards (decorative, pending Kenny's OK) ================= -->
+<section class="quiver" id="quiver" data-bg="#08303F" data-fg="#FBF7F0" aria-hidden="true">
+  <div class="qrow">
+    <span class="bd" style="--k:1.5;--mt:8px;--r:-5deg" data-par="6"><img src="media/art-yellow.webp" alt="" width="194" height="1000" loading="lazy" decoding="async"></span>
+    <span class="bd" style="--k:1.46;--mt:60px;--r:3deg" data-par="-4"><img src="media/art-white.webp" alt="" width="279" height="1000" loading="lazy" decoding="async"></span>
+    <span class="bd" style="--k:1.52;--mt:22px;--r:-2deg" data-par="9"><img src="media/art-black.webp" alt="" width="272" height="1000" loading="lazy" decoding="async"></span>
+    <span class="bd" style="--k:1.48;--mt:70px;--r:4deg" data-par="-7"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async"></span>
+    <span class="bd" style="--k:1.44;--mt:30px;--r:-3deg" data-par="5"><img src="media/art-thruster.webp" alt="" width="279" height="1000" loading="lazy" decoding="async"></span>
+  </div>
+</section>
+
+<!-- ================= v4. BUILT FOR THE BIG DAYS (big wave · Mexico) ================= -->
+<section class="bigwave" id="bigwave" data-bg="#08303F" data-fg="#FBF7F0">
+  <div class="art-layer" aria-hidden="true"><span class="bd bw-white ghost" data-par="5"><img src="media/art-white.webp" alt="" width="279" height="1000" loading="lazy" decoding="async"></span></div>
+  <div class="wrap">
+    <div class="bw-head">
+      <div><p class="eyebrow">Big Wave Specialist · Mexico</p><h2 class="h2">Built for the <em>big days.</em></h2></div>
+      <div>
+        <p class="lead">Precise, handcrafted big-wave boards, tested worldwide and fine tuned in Australia, Hawaii and Indonesia. Big-wave riders order from Kenny from overseas, including Mexico.</p>
+        <p class="lead" style="margin-top:12px"><span class="ph">[PLACEHOLDER: 2–3 lines in Kenny’s own voice on big days and Mexico]</span></p>
+      </div>
+    </div>
+    <div class="bw-media">
+      <figure class="bw-photo">
+        <!-- [PLACEHOLDER] Swap for: a Godfrey gun on a big Mexican wave (rider named, with their OK), 2000px WebP.
+             Stand-in below is stock open ocean (Coverr), not a Godfrey rider. -->
+        <img id="bwImg" src="media/ocean-aerial.webp" alt="Open ocean swell, a stand-in until the Godfrey big-wave photo arrives" width="1920" height="1080" loading="lazy" decoding="async">
+        <span class="bw-tag">BIG WAVE · MEXICO</span>
+        <figcaption><span class="ph">[PLACEHOLDER: photo of a Godfrey gun on a big Mexican wave]</span><small>Stand-in: open ocean, stock footage still.</small></figcaption>
+      </figure>
+      <figure class="bw-poster">
+        <img src="media/kenny-bigwave-poster.webp" alt="Kenny’s Big Wave Specialists poster: Godfrey guns, the Gun Club badge and a rider on a big wave." width="1080" height="1620" loading="lazy" decoding="async">
+        
+        <figcaption>From Kenny’s own Big Wave Specialists poster</figcaption>
+      </figure>
+    </div>
+    <ul class="bw-lines" aria-label="Lines from Kenny’s posters">
+      <li>Big Wave Specialists</li><li>Gun Club</li><li>Code Black</li><li>Tested worldwide · fine tuned in Australia, Hawaii &amp; Indonesia</li>
+    </ul>
+    <div class="bw-cards">
+      <article class="bw-card rv">
+        <span class="k">01 · Guns &amp; step-ups</span>
+        <h3>Guns &amp; step-ups</h3>
+        <p>From a step-up for when it gets serious to a full gun like the 9'6" Sunset Beach model.</p>
+        <dl>
+          <dt>Length range</dt><dd><span class="ph">[PLACEHOLDER: e.g. 6'6"–10'6"]</span></dd>
+          <dt>Rails</dt><dd><span class="ph">[PLACEHOLDER: rail shape for big waves]</span></dd>
+          <dt>Rocker</dt><dd><span class="ph">[PLACEHOLDER: entry and tail rocker]</span></dd>
+        </dl>
+      </article>
+      <article class="bw-card rv">
+        <span class="k">02 · Mexico</span>
+        <h3>Mexico boards</h3>
+        <p>Boards for riders who chase the big Mexican swells, shipped from the Gold Coast.</p>
+        <dl>
+          <dt>Which breaks</dt><dd><span class="ph">[PLACEHOLDER: the breaks Kenny shapes for]</span></dd>
+          <dt>Who rides them</dt><dd><span class="ph">[PLACEHOLDER: riders, named with their OK]</span></dd>
+        </dl>
+      </article>
+      <article class="bw-card rv">
+        <span class="k">03 · Shaped for you</span>
+        <h3>Shaped for your trip</h3>
+        <p>Tell Kenny where you’re heading and he’ll build the board for that trip.</p>
+        <dl><dt>Freight</dt><dd>See the shipping estimate in the board builder, including Mexico.</dd></dl>
+      </article>
+    </div>
+    <a class="btn btn-sun" href="#custom" data-preset="bigwave">Talk big waves with Kenny <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= 4. THE SHAPE ================= -->
+<section class="shape" id="shape" data-bg="#E5D8C2" data-fg="#111214">
+  <div class="art-layer" aria-hidden="true"><span class="bd sh-black ghost" data-par="5"><img src="media/art-black.webp" alt="" width="272" height="1000" loading="lazy" decoding="async"></span><span class="bd sh-ice" data-par="6"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async"></span></div>
+  <div class="wrap shape-grid">
+    <div>
+      <p class="eyebrow">The shape</p>
+      <h2 class="h2">Every board starts as a <em>single line.</em></h2>
+      <p class="lead" style="margin-top:20px">These are real custom orders off Kenny's bench, drawn to their actual dimensions. Pick one and watch the template draw.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a board" id="shapeTabs"></div>
+      <div class="specs" aria-live="polite">
+        <div><b id="spL">9'6"</b><small>Length</small></div>
+        <div><b id="spW">19⅞"</b><small>Width</small></div>
+        <div><b id="spT">3¼"</b><small>Thickness</small></div>
+      </div>
+      <p class="shape-note" id="spNote"></p>
+    </div>
+    <div class="blueprint" id="blueprint">
+      <div class="stamp" id="bpStamp">Plan view · to scale</div>
+      <svg id="bpSvg" viewBox="0 0 420 640" role="img" aria-labelledby="bpTitle"><title id="bpTitle">Shaper's template of the selected board</title><g id="bpG"></g></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. THE PROCESS ================= -->
+<section class="process" id="process" data-bg="#0E4D64" data-fg="#FBF7F0">
+  <div class="art-layer" aria-hidden="true"><span class="bd pr-ice ghost" data-par="5"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async"></span></div>
+  <div class="ocean-bg" aria-hidden="true">
+    <video muted loop playsinline preload="none" poster="media/ocean-dark.webp" data-src-mp4="media/ocean-loop.mp4"></video>
+    <div class="ocean-veil"></div>
+  </div>
+  <div class="wrap">
+    <p class="eyebrow" style="margin-bottom:clamp(24px,5vw,60px)">The process</p>
+    <div class="proc-grid">
+      <div class="proc-pin" id="procPin">
+        <div class="proc-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <!-- [PLACEHOLDER] One WebP photo per step (1200x1500). Replace each .slot span with <img ... loading="lazy" decoding="async"> -->
+        <div class="frame on"><div class="slot"><img src="media/kenny-bay-2.webp" alt="A board on the stands in Kenny’s shaping bay." width="1080" height="1434" loading="lazy" decoding="async"></div><span class="num">01</span></div>
+        <div class="frame"><div class="slot"><img src="media/kenny-bay-1.webp" alt="Inside Kenny’s shaping bay, a board on the stand." width="1080" height="1434" loading="lazy" decoding="async"></div><span class="num">02</span></div>
+        <div class="frame"><div class="slot"><img src="media/kenny-board-5fin.webp" alt="A finished Godfrey five-fin-box board (rideable as a quad or a thruster) with a Ken Godfrey Since 1974 sticker." width="1600" height="1200" loading="lazy" decoding="async"></div><span class="num">03</span></div>
+        <div class="frame"><div class="slot"><img src="media/ocean-aerial.webp" alt="Open ocean swell — atmospheric, not a rider on a Godfrey board." width="1920" height="1080" loading="lazy" decoding="async"></div><span class="num">04</span></div>
+      </div>
+      <div>
+        <div class="step on"><span class="n">STEP 01</span><h3>Shape</h3><p>You talk to Kenny, not a sales desk. Your height, weight, waves and the board you ride now become an outline, a rocker and a set of rails, cut by hand from the blank. <span class="ph">[PLACEHOLDER: Kenny's own words on shaping]</span></p></div>
+        <div class="step"><span class="n">STEP 02</span><h3>Glass</h3><p>Clear, tint or pigment. The colour goes in with the glass, like the ice-blue tint on a recent malibu or the light-blue pigment on an EPS epoxy swallow. <span class="ph">[PLACEHOLDER: who glasses, and PU or EPS options]</span></p></div>
+        <div class="step"><span class="n">STEP 03</span><h3>Sand</h3><p>The finish, fin set-up and final checks. Twin, thruster, quad, five-fin-box or 2+1, depending on the board and how you surf it. <span class="ph">[PLACEHOLDER: Kenny's words on finishing]</span></p></div>
+        <div class="step"><span class="n">STEP 04</span><h3>Surf</h3><p>Pick it up, paddle it out, then tell Kenny how it goes. That feedback goes into your next board. <span class="ph">[PLACEHOLDER: lead time, e.g. "about X weeks"]</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= v5. MODELS (clean grid: big boards on plain backgrounds, dimensions, one Order / Custom button) ================= -->
+<section class="models" id="boards" data-bg="#FBF7F0" data-fg="#111214">
+  <div class="wrap">
+    <div class="models-head">
+      <div><p class="eyebrow">The Godfrey range</p><h2 class="h2">Pick a <em>model.</em></h2></div>
+      <p class="lead">Every board is 100% hand-shaped by Kenny and made to your size. There are no prices online: ask Kenny for a quote. <span class="ph">[PLACEHOLDER: Kenny to confirm the [TBC] dimensions and send photos of each model]</span></p>
+    </div>
+    <ul class="mgrid" id="modelGrid" aria-label="Godfrey board models"></ul>
+    <ol class="msteps" aria-label="How ordering works">
+      <li><b>Choose</b><br>Pick a model, or start from scratch.</li>
+      <li><b>Tell Kenny</b><br>Add your size, the waves you ride and where it is going. You will see a freight estimate.</li>
+      <li><b>Confirm</b><br>Kenny speaks directly with you to confirm shape, price and freight.</li>
+      <li><b>Shape</b><br>Pay the deposit and Kenny shapes it by hand. Lead time <span class="ph">[PLACEHOLDER: X weeks]</span></li>
+    </ol>
+    <p class="models-foot"><a class="tl" href="#custom">Not sure which model? Use the board guide →</a><span>Or speak directly to the shaper: <a class="tl" href="tel:+61404258724">0404 258 724</a></span></p>
+  </div>
+</section>
+
+<!-- ================= v4. THIS WEEK IN THE SHAPING BAY ================= -->
+<section class="weekly" id="videos" data-bg="#0B1320" data-fg="#FBF7F0">
+  <div class="wrap">
+    <div class="weekly-head">
+      <div><p class="eyebrow">This week in the shaping bay</p><h2 class="h2">Straight from <em>the shed.</em></h2></div>
+      <p class="lead" style="max-width:440px">Kenny posts a new video every week: new shapes, boards for new waves, and what’s on the stands. Follow along on <a href="#" data-ph="INSTAGRAM_URL">Instagram <span class="ph">[INSTAGRAM_URL]</span></a>.</p>
+    </div>
+    <!-- ===== WHERE TO PASTE THE VIDEOS =====
+         Easiest: edit CONFIG.VIDEOS in the script (type 'youtube' | 'instagram' | 'video').
+           youtube   : src = the video link or 11-character ID (click-to-play, youtube-nocookie)
+           instagram : src = the post or reel link, e.g. https://www.instagram.com/reel/XXXX/  (IG embeds are taller than 16:9)
+           video     : src = an .mp4 URL (e.g. GHL media library), poster = a .jpg/.webp URL; plays inline with controls
+         Or paste an embed straight into #weeklyPlayer, replacing the placeholder markup inside it. -->
+    <div class="player rv" id="weeklyPlayer">
+      <img src="media/kenny-bay-1.webp" alt="Kenny’s shaping bay. Stand-in until this week’s video is added." width="1080" height="1434" loading="lazy" decoding="async">
+      <button type="button" class="play" id="weeklyPlay" aria-label="Play this week’s video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="currentColor"/></svg></button>
+      <div class="p-cap"><b>This week’s video</b><small><span class="ph">[PLACEHOLDER: latest video embed + title]</span></small></div>
+      
+    </div>
+    <div class="vtiles" id="weeklyTiles">
+      <button type="button" class="vtile" data-i="0"><img src="media/kenny-board-black.webp" alt="" loading="lazy" decoding="async"><span class="mini-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="currentColor"/></svg></span><span class="wk">Last week <span class="ph">[VIDEO_2]</span></span></button>
+      <button type="button" class="vtile" data-i="1"><img src="media/kenny-board-short-floor.webp" alt="" loading="lazy" decoding="async"><span class="mini-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="currentColor"/></svg></span><span class="wk">2 weeks ago <span class="ph">[VIDEO_3]</span></span></button>
+      <button type="button" class="vtile" data-i="2"><img src="media/kenny-board-thruster.webp" alt="" loading="lazy" decoding="async"><span class="mini-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="currentColor"/></svg></span><span class="wk">3 weeks ago <span class="ph">[VIDEO_4]</span></span></button>
+    </div>
+    <p class="weekly-note">Stand-in stills are Kenny’s own board and bay photos. Real video thumbnails replace them automatically.</p>
+  </div>
+</section>
+
+<!-- ================= v4. REVIEWS / TRUST ================= -->
+<section class="reviews" id="reviews" data-bg="#EFE6D6" data-fg="#111214">
+  <div class="art-layer" aria-hidden="true"><span class="bd rv-ice" data-par="5"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async"></span><span class="bd rv-yellow" data-par="6"><img src="media/art-yellow.webp" alt="" width="194" height="1000" loading="lazy" decoding="async"></span></div>
+  <div class="wrap">
+    <p class="eyebrow">Riders on their Godfreys</p>
+    <h2 class="h2">In their <em>own words.</em></h2>
+    <div class="trust">
+      <div><b>Since 1974</b><small>Shaping boards</small></div>
+      <div><b>50 years</b><small>In the shaping bay</small></div>
+      <div><b>Big wave</b><small>Specialists</small></div>
+      <div><b>Direct</b><small>Talk to the shaper</small></div>
+    </div>
+    <!-- [PLACEHOLDER] Real reviews only, with each customer's OK. Add them in REVIEWS in the script (quote, name, board, photo). -->
+    <div class="rgrid" id="reviewGrid"></div>
+    <div class="reviews-cta">
+      <a class="btn btn-ink" href="#" id="googleReview" data-link="GOOGLE_REVIEW_LINK">Leave Kenny a Google review <span class="arr" aria-hidden="true">→</span></a>
+      <p>Ridden a Godfrey? A few words on Google helps other riders find Kenny. <span class="ph">[GOOGLE_REVIEW_LINK]</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. BUILD YOUR BOARD ================= -->
+<section class="custom" id="custom" data-bg="#1A2338" data-fg="#FBF7F0">
+  <div class="ocean-bg" aria-hidden="true">
+    <video muted loop playsinline preload="none" poster="media/ocean-dark.webp" data-src-mp4="media/ocean-loop.mp4"></video>
+    <div class="ocean-veil"></div>
+  </div>
+  <div class="wrap">
+    <div class="custom-head">
+      <div><p class="eyebrow">Custom boards</p><h2 class="h2">Build your <em>board.</em></h2></div>
+      <p class="lead" style="max-width:440px">Pick a shape and colours, tell Kenny about you and where it’s going, and send it. The numbers are a rough starting guide and the freight is an estimate only. There are no prices online: call or ask Kenny for a quote on every board. Kenny finalises every board with you. Lead time <span class="ph">[PLACEHOLDER: X weeks]</span>.</p>
+    </div>
+    <div class="builder">
+      <div class="preview">
+        <div class="view-toggle" role="group" aria-label="Board view">
+          <button type="button" id="vDeck" aria-pressed="true">Deck</button>
+          <button type="button" id="vBottom" aria-pressed="false">Bottom</button>
+        </div>
+        <div class="board3d" id="board3d" aria-live="polite">
+          <div class="flip" id="flip">
+            <div class="face front" id="faceDeck"></div>
+            <div class="face back" id="faceBottom"></div>
+          </div>
+        </div>
+        <p class="drag-hint" aria-hidden="true">Drag to tilt · tap Bottom to flip</p>
+        <div class="rec" aria-live="polite">
+          <div><b id="recLen">6'0"</b><small>Length</small></div>
+          <div><b id="recVol">32L</b><small>Volume</small></div>
+          <div><b id="recFins">Thruster</b><small>Fins</small></div>
+        </div>
+        <p class="rec-note" id="recNote">Rough starting guide only. Kenny shapes the final board around you.</p>
+      </div>
+
+      <form class="panel" id="orderForm" novalidate>
+        <fieldset><legend>Shape</legend><div class="chips" id="shapeChips"></div></fieldset>
+        <div class="two">
+          <fieldset><legend>Deck colour <span id="deckName"></span></legend><div class="swatches" id="deckSw"></div></fieldset>
+          <fieldset><legend>Accent <span id="accName"></span></legend><div class="swatches" id="accSw"></div></fieldset>
+        </div>
+        <fieldset><legend>Finish</legend><div class="chips" id="finishChips"></div></fieldset>
+        <div class="two">
+          <div class="range"><label class="lbl" for="hIn">Height <output id="hVal" for="hIn">178 cm</output></label><input type="range" id="hIn" name="height" min="140" max="205" value="178"></div>
+          <div class="range"><label class="lbl" for="wIn">Weight <output id="wVal" for="wIn">78 kg</output></label><input type="range" id="wIn" name="weight" min="40" max="130" value="78"></div>
+        </div>
+        <fieldset><legend>Your surfing</legend><div class="chips" id="abilChips"></div></fieldset>
+        <fieldset><legend>Usual waves</legend><div class="chips" id="waveChips"></div></fieldset>
+        <div class="two">
+          <div class="field"><label for="fLen">Length you’re after</label><select id="fLen" name="length"><option value="">Use the guide</option></select></div>
+          <div class="field"><label for="fShip">Ship to</label>
+            <select id="fShip" name="ship">
+              <option value="pickup">Pick-up (free)</option>
+              <optgroup label="Australia">
+                <option value="au_local">Local area</option>
+                <option value="au_east">East coast (QLD, NSW, VIC, ACT)</option>
+                <option value="au_far">SA / TAS / WA / NT</option>
+              </optgroup>
+              <optgroup label="International">
+                <option value="nz">New Zealand</option>
+                <option value="mx">Mexico &amp; Central America</option>
+                <option value="us">USA &amp; Canada</option>
+                <option value="asia">Indonesia &amp; Asia</option>
+                <option value="eu">UK &amp; Europe</option>
+                <option value="other">Rest of the world</option>
+              </optgroup>
+            </select></div>
+        </div>
+        <div class="ship" id="shipBox" aria-live="polite">
+          <div class="ship-top"><span class="ship-zone" id="shipZone">Pick-up</span><b class="ship-cost" id="shipCost">Free</b></div>
+          <div class="ship-days" id="shipDays">Collect from the shaping bay</div>
+          <div class="ship-fx" id="shipFx" hidden></div>
+          <p class="ship-note"><span class="ship-badge">Estimate only</span>Kenny confirms the exact freight (with insurance and packing) when he quotes your board.</p>
+        </div>
+        <div class="two">
+          <div class="field"><label for="fName">Name</label><input id="fName" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="fPhone">Mobile</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+        <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="fNotes">Anything else?</label><textarea id="fNotes" name="notes" rows="3" placeholder="Where you surf, what you ride now, the board you've always wanted"></textarea></div>
+        <label class="consent"><input type="checkbox" id="fConsent" name="consent" value="yes"><span>Yes, Kenny can send me news on new boards and his weekly videos by email or SMS. Unsubscribe any time. (Optional. Your order reply comes either way.)</span></label>
+        <button class="btn btn-sun" type="submit">Send my board to Kenny <span class="arr" aria-hidden="true">→</span></button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        <p class="direct">Rather talk? Ring Kenny direct on <a href="tel:+61404258724">0404 258 724</a> for a quote.</p>
+        <p class="direct repair-line">Need a repair? Kenny can get your board repaired through a trusted Gold Coast repairer.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= v5. DRIFT STRIP: boards laid flat, sliding with the scroll (decorative) ================= -->
+<section class="drift" id="drift" data-bg="#0B1320" data-fg="#FBF7F0" aria-hidden="true">
+  <div class="drow">
+    <span class="flat" style="--ar:0.279"><img src="media/art-white.webp" alt="" width="279" height="1000" loading="lazy" decoding="async" style="--r:90deg"></span>
+    <span class="flat" style="--ar:0.194"><img src="media/art-yellow.webp" alt="" width="194" height="1000" loading="lazy" decoding="async" style="--r:-90deg"></span>
+    <span class="flat" style="--ar:0.279"><img src="media/art-thruster.webp" alt="" width="279" height="1000" loading="lazy" decoding="async" style="--r:90deg"></span>
+    <span class="flat" style="--ar:0.22"><img src="media/art-ice.webp" alt="" width="220" height="1000" loading="lazy" decoding="async" style="--r:-90deg"></span>
+    <span class="flat" style="--ar:0.272"><img src="media/art-black.webp" alt="" width="272" height="1000" loading="lazy" decoding="async" style="--r:90deg"></span>
+    <span class="flat" style="--ar:0.279"><img src="media/art-white.webp" alt="" width="279" height="1000" loading="lazy" decoding="async" style="--r:-90deg"></span>
+  </div>
+</section>
+
+<!-- ================= 8. SHOP ================= -->
+<section class="shop" id="shop" data-bg="#0B1320" data-fg="#FBF7F0">
+  <div class="wrap">
+    <p class="eyebrow">Merch</p>
+    <h2 class="h2">Godfrey <em>merch.</em></h2>
+    <p class="lead" style="margin-top:10px">Logo tees and hoodies, printed on demand. <span class="ph">[PLACEHOLDER: confirm products and GHL store links]</span></p>
+    <div class="shop-grid" id="shopGrid"></div>
+    <p class="shop-note">Images are mockups using Kenny’s own logos. Checkout, sizes and merch shipping are handled in Kenny’s online store at checkout, separate from the board freight estimate.</p>
+  </div>
+</section>
+
+<!-- ================= 9. COMMUNITY + FOOTER ================= -->
+<section class="community" id="contact" data-bg="#0B1320" data-fg="#FBF7F0">
+  <div class="ocean-bg" aria-hidden="true">
+    <video muted loop playsinline preload="none" poster="media/ocean-dark.webp" data-src-mp4="media/ocean-loop.mp4"></video>
+    <div class="ocean-veil"></div>
+  </div>
+  <div class="wrap">
+    <div class="community-head">
+      <div><p class="eyebrow">Follow along</p><h2 class="h2">Fresh off <em>the rack.</em></h2></div>
+      <p class="lead" style="max-width:420px">New boards, custom orders and the crew riding them, on <a href="https://www.facebook.com/godfreysurf" rel="noopener">Facebook</a> and <a href="#" data-ph="INSTAGRAM_URL">Instagram <span class="ph">[PLACEHOLDER: handle]</span></a>.</p>
+    </div>
+    <!-- [PLACEHOLDER] Six square WebP photos (Kenny's own posts he's happy to reuse). Link each to its post. -->
+    <!-- Photos Kenny emailed on 2 Dec 2026. Pending his OK to publish. Not taken from Instagram/Facebook scrapes. -->
+    <div class="grid6">
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="Ice-blue malibu, length on request"><div class="slot"><img src="media/kenny-malibu-iceblue.webp" alt="Ice-blue malibu with the Godfrey wave logo, length on request." width="712" height="2399" loading="lazy" decoding="async"></div></a>
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="White Godfrey pin-tail"><div class="slot"><img src="media/kenny-board-white-pin.webp" alt="A white Godfrey pin-tail." width="1600" height="1200" loading="lazy" decoding="async"></div></a>
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="Godfrey thruster"><div class="slot"><img src="media/kenny-board-thruster.webp" alt="A Godfrey thruster." width="1600" height="1200" loading="lazy" decoding="async"></div></a>
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="Five-fin-box Godfrey (quad or thruster)"><div class="slot"><img src="media/kenny-board-5fin.webp" alt="A Godfrey five-fin-box board (rideable as a quad or a thruster) with a Since 1974 sticker." width="1600" height="1200" loading="lazy" decoding="async"></div></a>
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="9'9" Glider Malibu"><div class="slot"><img src="media/kenny-glider-deck.webp" alt="9'9&quot; Glider Malibu: yellow deck with blue rails and the Godfrey wave logo." width="523" height="1800" loading="lazy" decoding="async"></div></a>
+      <a href="https://www.facebook.com/godfreysurf" rel="noopener" aria-label="Kenny’s shaping bay"><div class="slot"><img src="media/kenny-bay-2.webp" alt="Inside Kenny’s shaping bay." width="1080" height="1434" loading="lazy" decoding="async"></div></a>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#top"><svg aria-hidden="true" style="width:40px;height:46px"><use href="#gmark"/></svg><span><b style="font-size:1.5rem">Godfrey</b><small>Surfboards</small></span></a>
+          <p style="margin-top:16px;max-width:300px">Custom surfboards, handshaped by Ken Godfrey. Talk direct to the shaper.</p>
+        </div>
+        <div><h4>Based</h4><p>Gold Coast, QLD<br><span class="ph">[PLACEHOLDER: visiting details, by appointment?]</span></p></div>
+        <div><h4>Contact</h4><ul><li><a href="tel:+61404258724">0404 258 724</a></li><li><a href="#" data-ph="EMAIL"><span class="ph">[PLACEHOLDER: email]</span></a></li></ul></div>
+        <div><h4>Social</h4><ul><li><a href="https://www.facebook.com/godfreysurf" rel="noopener">Facebook</a></li><li><a href="#" data-ph="INSTAGRAM_URL">Instagram <span class="ph">[PLACEHOLDER]</span></a></li></ul></div>
+      </div>
+    </div>
+    <div class="giant" aria-hidden="true">
+      <svg viewBox="-90 -8 1180 240" preserveAspectRatio="xMidYMid meet" focusable="false">
+        <defs>
+          <linearGradient id="godfreyFill" x1="0" y1="0" x2="1" y2="0.18">
+            <stop offset="0%" stop-color="#C8E8F6"/>
+            <stop offset="32%" stop-color="#62B5E5"/>
+            <stop offset="70%" stop-color="#FFD9A8"/>
+            <stop offset="100%" stop-color="#E8794A"/>
+          </linearGradient>
+        </defs>
+        <text id="godfreyWord" x="500" y="178" text-anchor="middle" font-family="Archivo, system-ui, sans-serif" font-weight="900" font-stretch="110%" font-size="200" letter-spacing="-6" fill="url(#godfreyFill)">GODFREY</text>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="legal"><span>© <span id="yr"></span> Godfrey Surfboards</span><span><span class="ph">[PLACEHOLDER: ABN]</span></span></div>
+      <p class="credits">Ocean still: Dane Amacher, Pexels. Merch images are mockups. Ocean footage: Coverr. Optional barrel loop: Daniel Torobekov, Pexels (stock surfer, atmosphere only). Workshop and board photos from Kenny, including the board cut-outs used as decorative art.</p>
+    </div>
+  </footer>
+</section>
+
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+/* ============================ SHIPPING: edit here ============================ */
+// EXAMPLE FIGURES ONLY: replace with Kenny's real courier quotes (AUD)
+var SHIPPING = {
+  pickup:   { label: 'Pick-up',                  std: [0, 0],     long: [0, 0],      days: 'Collect from the shaping bay' },
+  au_local: { label: 'Local area',               std: [60, 90],   long: [90, 130],   days: '2–5 business days' },
+  au_east:  { label: 'East coast',               std: [90, 140],  long: [140, 220],  days: '3–7 business days' },
+  au_far:   { label: 'SA / TAS / WA / NT',       std: [130, 190], long: [190, 300],  days: '5–10 business days' },
+  nz:       { label: 'New Zealand',              std: [250, 350], long: [350, 500],  days: '7–14 business days' },
+  mx:       { label: 'Mexico & Central America', std: [450, 650], long: [650, 950],  days: '10–21 business days' },
+  us:       { label: 'USA & Canada',             std: [400, 600], long: [600, 900],  days: '10–20 business days' },
+  asia:     { label: 'Indonesia & Asia',         std: [300, 450], long: [450, 700],  days: '7–15 business days' },
+  eu:       { label: 'UK & Europe',              std: [450, 650], long: [650, 950],  days: '10–21 business days' },
+  other:    { label: 'Rest of the world',        std: [500, 750], long: [750, 1100], days: 'Kenny will quote' }
+};
+var LONG_INCHES = 90; // over 7'6" = long band
+// APPROXIMATE EXAMPLE EXCHANGE RATES ONLY (1 AUD = x), for a rough hint to overseas riders. Not live. Edit or set to {} to hide.
+var FX_HINT = { nz:['NZ$', 1.10], mx:['US$', 0.65], us:['US$', 0.65], asia:['US$', 0.65], eu:['€', 0.60], other:['US$', 0.65] };
+
+/* ============================ CONFIG: edit here ============================ */
+var CONFIG = {
+  /* ---- Contact ---- */
+  PHONE:               '+61404258724',                // on Kenny's own poster ("Speak directly to the shaper").
+  ORDER_EMAIL:         '[PLACEHOLDER_EMAIL]',         // confirm the order email address ([DOMAIN] to be confirmed; the old domain is no longer used)
+  INSTAGRAM_URL:       '[INSTAGRAM_URL]',
+  /* ---- GoHighLevel order flow (do not edit Brant's GHL from here; paste URLs once built) ---- */
+  GHL_WEBHOOK_URL:     '[GHL_WEBHOOK_URL]',           // Workflow trigger "Inbound Webhook" URL. Orders POST as JSON. Preferred.
+  GHL_FORM_URL:        '[GHL_FORM_URL]',              // Optional hosted GHL form link. Used only if no webhook. Fields pre-fill via query string.
+  DEPOSIT_PAYMENT_URL: '[DEPOSIT_PAYMENT_URL]',       // Optional GHL payment link / invoice link shown after a successful order.
+  GOOGLE_REVIEW_LINK:  '[GOOGLE_REVIEW_LINK]',
+  /* ---- Shop (GHL store + Printful/Printify). Buy buttons use these; leave '[...]' until the products exist ---- */
+  GHL_PRODUCT_URLS:    ['[GHL_PRODUCT_URL_1]', '[GHL_PRODUCT_URL_2]', '[GHL_PRODUCT_URL_3]'],   // white tee, black tee, hoodie
+  SHOP_PRICES:         ['[PRICE_1]', '[PRICE_2]', '[PRICE_3]'],                                  // set once the store prices are decided
+  GHL_FIX_STICKY:      true,                          // un-clips GHL wrappers that set overflow:hidden (breaks the pinned scroll scenes)
+  /* ---- Media hosting ----
+     Local / zip preview: leave as is (files load from ./media/).
+     On GHL: upload each file to the Media Library and map its filename to its URL, e.g.
+       MEDIA: { 'hero-barrel.webp': 'https://assets.cdn.filesafe.space/.../hero-barrel.webp' }
+     or set MEDIA_BASE to a folder URL that holds all files with the same names. */
+  MEDIA_BASE: '',
+  MEDIA: {},
+  /* ---- Weekly videos (see the comment above #weeklyPlayer) ---- */
+  VIDEOS: {
+    latest:   { type: '', src: '', poster: '', title: '' },   // [PLACEHOLDER] this week's video
+    previous: [
+      { type: '', src: '', poster: '', title: '' },           // [PLACEHOLDER] last week
+      { type: '', src: '', poster: '', title: '' },           // [PLACEHOLDER] 2 weeks ago
+      { type: '', src: '', poster: '', title: '' }            // [PLACEHOLDER] 3 weeks ago
+    ]
+  }
+};
+/* [PLACEHOLDER] Real reviews only, each with the customer's OK. Up to 6. Leave empty to show placeholder slots.
+   { headline:'optional', quote:'…', name:'First name + town', board:'e.g. 9\'6" Sunset Beach gun', photo:'media/rider-1.webp' } */
+var REVIEWS = [];
+/* Review slots shown while REVIEWS is empty. The two headlines are phrases Kenny says are on his current website; the quote body, name and OK are still [PLACEHOLDER].
+   When the exact quote is in, add { headline:'The Foam Whisperer', quote:'…', name:'First name + town', board:'…' } to REVIEWS above. */
+var REVIEW_SLOTS = [ { headline:'The Foam Whisperer' }, { headline:'The world\u2019s best underground shaper' }, {} ];
+/* [PLACEHOLDER] Merch via the GHL store + Printful/Printify (print on demand). Prices left blank on purpose.
+   Mockup images use Kenny's chunky wordmark (front) and wave logo (back). */
+var SHOP = [
+  { name:'Logo Tee · White', price:CONFIG.SHOP_PRICES[0], front:'media/merch-tee-white-front.webp', back:'media/merch-tee-white-back.webp', link:CONFIG.GHL_PRODUCT_URLS[0], sizes:['S','M','L','XL','XXL'] },
+  { name:'Logo Tee · Black', price:CONFIG.SHOP_PRICES[1], front:'media/merch-tee-black-front.webp', back:'media/merch-tee-black-back.webp', link:CONFIG.GHL_PRODUCT_URLS[1], sizes:['S','M','L','XL','XXL'] },
+  { name:'Logo Hoodie',      price:CONFIG.SHOP_PRICES[2], front:'media/merch-hoodie-front.webp',    back:'media/merch-hoodie-back.webp',    link:CONFIG.GHL_PRODUCT_URLS[2], sizes:['S','M','L','XL'] }
+];
+/* Real boards, from Kenny's public posts (dims in inches). */
+var REAL = [
+  { id:'gun',  name:'Sunset Beach Gun',     type:'gun',     L:114, W:19.875, T:3.25, dims:['9\'6"','19⅞"','3¼"'], fins:'thruster', tint:'#BFE3F4',
+    note:'Classic Hawaiian-style big-wave gun, the Sunset Beach model.' },
+  { id:'mal',  name:'Classic Malibu',       type:'mal',     L:108, W:22.25,  T:2.75, dims:['9\'0"','22¼"','2¾"'], fins:'single', tint:'#BFE3F4',
+    note:'Spiral Vee: vee running the entire length, with a deep double concave for two-thirds of the bottom, in a high-performance rocker with extra tail lift. Ice-blue tint. Custom order for Agnes Water Malibu Club.' },
+  { id:'step', name:'Step-up Mini Gun',     type:'gun',     L:79,  W:19.125, T:2.5,  dims:['6\'7"','19⅛"','2½"'], fins:'thruster', tint:'#F4F1EA',
+    note:'Custom order for a long-time rider and old mate from Cronulla Point.' },
+  { id:'swal', name:'Double Flyer Swallow', type:'swallow', L:71,  W:19.75,  T:null, dims:['5\'11"','19¾"','[TBC]'], fins:'quad', tint:'#9FCFEA',
+    note:'4-fin, EPS epoxy, light-blue pigment top and bottom. Vee throughout with a double concave inside the vee through the tail.' }
+];
+/* Models grid. dims = [length, width, thickness]; '[TBC]' renders as a placeholder chip. Missing dimensions: ask Kenny.
+   img = Kenny's real board photo cut out on a plain background (media/art-*.webp); no img = drawn to scale from the dimensions. */
+var MODELS = [
+  { name:'9\'9" Glider Malibu', tag:'Malibu', type:'mal', L:117, W:23, dims:['9\'9"','[TBC]','[TBC]'], blurb:'His newest: a high-performance big malibu, yellow deck with blue rails and a 2+1 fin set-up.',
+    img:'media/art-yellow.webp', iw:194, img2:'media/art-ice.webp', iw2:220, alt:'9\'9" Glider Malibu, deck view: yellow deck with blue rails and the Godfrey wave logo.', len:117 },
+  { name:'Ice-blue Malibu', tag:'Malibu', type:'mal', L:108, W:22.25, dims:['[TBC]','[TBC]','[TBC]'], blurb:'Ice-blue tint with the Godfrey wave logo. Ask Kenny for the specs.',
+    img:'media/art-malibu.webp', iw:239, alt:'Ice-blue malibu with the Godfrey wave logo.', len:'' },
+  { name:'Sunset Beach Gun', tag:'Big-wave gun', type:'gun', L:114, W:19.875, dims:['9\'6"','19\u215e"','3\u00bc"'], blurb:'Classic Hawaiian-style big-wave gun.', deck:'#F4F1EA', acc:'#E8794A', fins:'thruster', len:114 },
+  { name:'Step-up Mini Gun', tag:'Step-up', type:'gun', L:79, W:19.125, dims:['6\'7"','19\u215b"','2\u00bd"'], blurb:'For when it gets serious.', deck:'#F0DDBF', acc:'#0A0A0A', fins:'thruster', len:79 },
+  { name:'Mid-length Twin', tag:'Mid-length', type:'mid', L:90, W:21, dims:['7\'6"','[TBC]','[TBC]'], blurb:'Fun and high-performance summer board.', deck:'#F4B48E', acc:'#0E4D64', fins:'twin', drawn:true, len:'' },
+  { name:'Double Flyer Swallow', tag:'Fish / swallow', type:'swallow', L:71, W:19.75, dims:['5\'11"','19\u00be"','[TBC]'], blurb:'4-fin, EPS epoxy, light-blue pigment, vee into double concave.', deck:'#9FCFEA', acc:'#0A0A0A', fins:'quad', len:71 },
+  { name:'Shortboard', tag:'Shortboard', type:'short', L:74, W:19.5, dims:['[TBC]','[TBC]','[TBC]'], blurb:'Thruster or five-fin box, built around your size and waves.',
+    img:'media/art-thruster.webp', iw:279, alt:'Godfrey shortboard with three fins and the Ken Godfrey signature.', len:'' },
+  { name:'Custom', tag:'Any shape', type:'short', L:74, W:19.5, custom:true, len:'' }
+];
+
+(function(){
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasGSAP = !!(window.gsap && window.ScrollTrigger);
+  var root = document.documentElement;
+  if (hasGSAP && !reduce) root.classList.add('js');
+  if (reduce) root.classList.add('reduce');
+  if (!hasGSAP) root.classList.add('no-pin');
+  var $ = function(s, c){ return (c || document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var page = $('#page');
+  $('#yr').textContent = new Date().getFullYear();
+  var isPH = function(v){ return !v || v.indexOf('[') > -1; };
+
+  /* ---------- Media URLs (configurable for GHL hosting) ---------- */
+  function mediaURL(u){
+    if (!u || u.indexOf('media/') !== 0) return u;
+    var f = u.slice(6);
+    if (CONFIG.MEDIA && CONFIG.MEDIA[f]) return CONFIG.MEDIA[f];
+    return CONFIG.MEDIA_BASE ? CONFIG.MEDIA_BASE.replace(/\/?$/, '/') + f : u;
+  }
+  if (CONFIG.MEDIA_BASE || (CONFIG.MEDIA && Object.keys(CONFIG.MEDIA).length)){
+    $$('[src^="media/"],[poster^="media/"],[srcset^="media/"],[data-src-mp4^="media/"]').forEach(function(el){
+      ['src','poster','srcset','data-src-mp4'].forEach(function(a){ var v = el.getAttribute(a); if (v && v.indexOf('media/') === 0) el.setAttribute(a, mediaURL(v)); });
+    });
+    $$('video').forEach(function(v){ if (v.querySelector('source')) v.load(); });
+  }
+  /* ---------- GHL: un-clip wrappers so position:sticky scenes still pin ---------- */
+  if (CONFIG.GHL_FIX_STICKY){
+    (function(){ var el = page.parentElement;
+      while (el && el !== document.body && el !== document.documentElement){
+        var cs = getComputedStyle(el);
+        if (/(hidden|auto|scroll)/.test(cs.overflow + cs.overflowX + cs.overflowY)){ el.style.overflow = 'visible'; el.style.overflowX = 'clip'; }
+        el = el.parentElement; }
+    })();
+  }
+  var telHref = 'tel:' + CONFIG.PHONE;
+  if (!isPH(CONFIG.INSTAGRAM_URL)) $$('[data-ph="INSTAGRAM_URL"]').forEach(function(a){ a.href = CONFIG.INSTAGRAM_URL; a.querySelector('.ph') && a.querySelector('.ph').remove(); });
+  if (!isPH(CONFIG.ORDER_EMAIL)) $$('[data-ph="EMAIL"]').forEach(function(a){ a.href = 'mailto:' + CONFIG.ORDER_EMAIL; a.textContent = CONFIG.ORDER_EMAIL; });
+
+  /* ---------- Toast ---------- */
+  var toastEl = $('#toast'), toastT;
+  function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('show'); }, 3600); }
+
+  /* ---------- Nav + mobile menu ---------- */
+  var nav = $('#nav'), lastY = 0, menuBtn = $('#menuBtn'), menu = $('#mobileMenu');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    nav.classList.toggle('solid', y > window.innerHeight * .5);
+    nav.classList.toggle('hide', y > lastY && y > window.innerHeight * 3 && !menu.classList.contains('open'));
+    lastY = y;
+  }, { passive:true });
+  function setMenu(open){
+    menu.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); menu.setAttribute('aria-hidden', !open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); document.body.style.overflow = open ? 'hidden' : '';
+    if (open) menu.querySelector('a').focus();
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')){ setMenu(false); menuBtn.focus(); } });
+
+  /* ---------- Board outline generator (inches → SVG) ---------- */
+  var PROFILES = {
+    gun:     [[0,0],[.04,.2],[.12,.52],[.25,.82],[.4,.97],[.5,1],[.62,.95],[.76,.76],[.88,.47],[.96,.18],[1,0]],
+    short:   [[0,0],[.03,.32],[.1,.64],[.22,.88],[.4,1],[.55,.98],[.72,.86],[.86,.66],[.95,.47],[1,.38]],
+    swallow: [[0,0],[.03,.44],[.1,.76],[.25,.95],[.45,1],[.65,.95],[.8,.83],[.9,.7],[.96,.6],[1,.56]],
+    mid:     [[0,0],[.02,.36],[.08,.68],[.2,.9],[.42,1],[.6,.96],[.78,.8],[.9,.56],[.97,.3],[1,.2]],
+    mal:     [[0,.04],[.006,.46],[.03,.75],[.1,.93],[.35,1],[.6,.97],[.8,.86],[.92,.7],[.98,.52],[1,.46]]
+  };
+  var TAIL = { gun:'pin', short:'squash', swallow:'swallow', mid:'round', mal:'square' };
+  function cr(pts){ // Catmull-Rom → cubic Bézier, assumes current point = pts[0]
+    var d = '';
+    for (var i = 0; i < pts.length - 1; i++){
+      var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+      d += ' C' + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + ' ' + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) + ' ' +
+                  (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + ' ' + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) + ' ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1);
+    }
+    return d;
+  }
+  function outline(type, L, W, s, ox, oy){
+    s = s || 5; var H = L * s, hw = W * s / 2, cx = (ox || 0) + hw, y0 = oy || 0, prof = PROFILES[type];
+    var R = prof.map(function(p){ return [cx + p[1] * hw, y0 + p[0] * H]; });
+    var Lp = prof.map(function(p){ return [cx - p[1] * hw, y0 + p[0] * H]; }).reverse();
+    var d = 'M' + cx.toFixed(1) + ' ' + y0.toFixed(1);
+    if (prof[0][1] > 0) d += ' L' + R[0][0].toFixed(1) + ' ' + R[0][1].toFixed(1);
+    d += cr(R);
+    var yT = y0 + H, tw = prof[prof.length - 1][1] * hw;
+    switch (TAIL[type]){
+      case 'pin': break;
+      case 'squash': d += ' Q' + cx.toFixed(1) + ' ' + (yT + 4).toFixed(1) + ' ' + (cx - tw).toFixed(1) + ' ' + yT.toFixed(1); break;
+      case 'square': d += ' L' + (cx - tw).toFixed(1) + ' ' + yT.toFixed(1); break;
+      case 'round': d += ' Q' + cx.toFixed(1) + ' ' + (yT + H * .03).toFixed(1) + ' ' + (cx - tw).toFixed(1) + ' ' + yT.toFixed(1); break;
+      case 'swallow': d += ' L' + cx.toFixed(1) + ' ' + (yT - H * .075).toFixed(1) + ' L' + (cx - tw).toFixed(1) + ' ' + yT.toFixed(1); break;
+    }
+    var Ls = TAIL[type] === 'pin' ? Lp.slice(1) : Lp;
+    d += cr(Ls);
+    if (prof[0][1] > 0) d += ' L' + cx.toFixed(1) + ' ' + y0.toFixed(1);
+    return { d: d + ' Z', cx: cx, H: H, hw: hw, y0: y0, yT: yT };
+  }
+  function finsSVG(set, o, colour){
+    var c = colour || '#0A0A0A', out = '', y = o.yT, H = o.H, cx = o.cx, hw = o.hw;
+    function fin(x, yy, h){ return '<path d="M' + x + ' ' + (yy - h) + ' Q' + (x + h * .28) + ' ' + (yy - h * .2) + ' ' + x + ' ' + yy + ' Q' + (x - h * .12) + ' ' + (yy - h * .5) + ' ' + x + ' ' + (yy - h) + 'Z" fill="' + c + '"/>'; }
+    var f = H * .028;
+    if (set === 'thruster'){ out = fin(cx, y - H * .035, f) + fin(cx - hw * .58, y - H * .1, f) + fin(cx + hw * .58, y - H * .1, f); }
+    else if (set === 'twin'){ out = fin(cx - hw * .6, y - H * .09, f * 1.2) + fin(cx + hw * .6, y - H * .09, f * 1.2); }
+    else if (set === 'quad'){ out = fin(cx - hw * .62, y - H * .12, f) + fin(cx + hw * .62, y - H * .12, f) + fin(cx - hw * .42, y - H * .07, f * .8) + fin(cx + hw * .42, y - H * .07, f * .8); }
+    else if (set === 'single'){ out = fin(cx, y - H * .05, f * 2.2); }
+    else if (set === '2+1'){ out = fin(cx, y - H * .05, f * 1.9) + fin(cx - hw * .6, y - H * .13, f * .7) + fin(cx + hw * .6, y - H * .13, f * .7); }
+    return out;
+  }
+  var uid = 0;
+  /* side: 'deck' | 'bottom'. finish: clear | tint | pigment */
+  function boardSVG(b, side, finish){
+    var id = 'bd' + (uid++), pad = 6, o = outline(b.type, b.L, b.W, 5, pad, pad), vbW = o.hw * 2 + pad * 2, vbH = o.H + pad * 2;
+    var fill = finish === 'clear' ? '#F7F5EF' : b.deck, op = finish === 'tint' ? .82 : 1;
+    var dark = /^#(0|1)/.test(b.deck) && finish !== 'clear';
+    var logoInk = dark ? '#FBF7F0' : '#0A0A0A';
+    var s = '<svg viewBox="0 0 ' + vbW.toFixed(0) + ' ' + vbH.toFixed(0) + '" data-w="' + vbW + '" data-h="' + vbH + '" aria-hidden="true">' +
+      '<defs><clipPath id="' + id + '"><path d="' + o.d + '"/></clipPath>' +
+      '<linearGradient id="' + id + 'g" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".35" stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>' +
+      '<path d="' + o.d + '" fill="#F7F5EF"/>' +
+      '<path d="' + o.d + '" fill="' + fill + '" fill-opacity="' + op + '"/>' +
+      '<g clip-path="url(#' + id + ')">';
+    if (side === 'deck'){
+      s += '<path d="' + o.d + '" fill="none" stroke="' + b.acc + '" stroke-width="' + (o.hw * .22).toFixed(1) + '"/>' +
+           '<path d="' + o.d + '" fill="none" stroke="' + (dark ? '#FBF7F0' : '#fff') + '" stroke-opacity=".6" stroke-width="' + (o.hw * .26).toFixed(1) + '" stroke-dasharray="0" style="mix-blend-mode:overlay"/>';
+    } else {
+      s += '<rect x="0" y="' + (o.yT - o.H * .16).toFixed(1) + '" width="' + vbW + '" height="' + (o.H * .04).toFixed(1) + '" fill="' + b.acc + '"/>' +
+           '<path d="M' + (o.cx - o.hw) + ' ' + (o.y0 + o.H * .25) + ' Q' + o.cx + ' ' + (o.y0 + o.H * .5) + ' ' + o.cx + ' ' + (o.yT - o.H * .05) + ' M' + (o.cx + o.hw) + ' ' + (o.y0 + o.H * .25) + ' Q' + o.cx + ' ' + (o.y0 + o.H * .5) + ' ' + o.cx + ' ' + (o.yT - o.H * .05) + '" fill="none" stroke="#000" stroke-opacity=".08" stroke-width="1.5"/>';
+    }
+    s += '<rect width="' + vbW + '" height="' + vbH + '" fill="url(#' + id + 'g)"/></g>' +
+      '<line x1="' + o.cx + '" y1="' + (o.y0 + 3) + '" x2="' + o.cx + '" y2="' + (o.yT - (TAIL[b.type] === 'swallow' ? o.H * .08 : 3)) + '" stroke="#7a5532" stroke-width="1.6" opacity="' + (finish === 'pigment' ? .15 : .7) + '"/>';
+    var lw = Math.min(o.hw * 1.1, 70), ly = o.y0 + o.H * (side === 'deck' ? .2 : .42);
+    s += '<use href="#gmark" x="' + (o.cx - lw / 2) + '" y="' + ly + '" width="' + lw + '" height="' + (lw * 1.2) + '"/>';
+    if (side === 'bottom'){
+      s += '<text x="' + o.cx + '" y="' + (ly + lw * 1.2 + 20) + '" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="' + (lw * .3).toFixed(1) + '" fill="' + logoInk + '" letter-spacing="1">GODFREY</text>';
+      s += finsSVG(b.fins, o, dark ? '#FBF7F0' : '#0A0A0A');
+    }
+    s += '<path d="' + o.d + '" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="1.5"/></svg>';
+    return s;
+  }
+
+  /* ---------- 4. THE SHAPE: blueprint that draws itself ---------- */
+  var bpG = $('#bpG'), tabsEl = $('#shapeTabs'), current = 0, drawTL = null, drawnOnce = false;
+  function inch(n){ var f = Math.floor(n / 12), i = n - f * 12; return f + '\'' + (Math.round(i * 8) / 8) + '"'; }
+  function blueprint(b){
+    var scale = 560 / (b.L * 5), s = 5 * scale, o = outline(b.type, b.L, b.W, s, 0, 0);
+    var ox = 190 - o.hw, oy = 40; // centre plan view at x=190
+    o = outline(b.type, b.L, b.W, s, ox, oy);
+    var maxT = 0, prof = PROFILES[b.type]; prof.forEach(function(p, i){ if (p[1] >= prof[maxT][1]) maxT = i; });
+    var wy = oy + prof[maxT][0] * o.H;
+    var g = '';
+    g += '<path class="ln" d="' + o.d + '"/>';
+    g += '<path class="ln thin" d="M' + o.cx + ' ' + (oy + 4) + ' L' + o.cx + ' ' + (o.yT - (TAIL[b.type] === 'swallow' ? o.H * .075 : 2)) + '"/>';
+    // fin boxes as small lines
+    var fy = o.yT - o.H * .1;
+    g += '<path class="ln thin" d="M' + (o.cx - o.hw * .55) + ' ' + fy + ' l0 -14 M' + (o.cx + o.hw * .55) + ' ' + fy + ' l0 -14"/>';
+    // length dimension (left)
+    var dx = ox - 34;
+    g += '<path class="dim" d="M' + dx + ' ' + oy + ' L' + dx + ' ' + o.yT + ' M' + (dx - 7) + ' ' + oy + ' l14 0 M' + (dx - 7) + ' ' + o.yT + ' l14 0 M' + (dx + 8) + ' ' + oy + ' L' + (o.cx - 4) + ' ' + oy + '"/>';
+    g += '<text class="big" x="' + (dx - 12) + '" y="' + (oy + o.H / 2) + '" text-anchor="middle" transform="rotate(-90 ' + (dx - 12) + ' ' + (oy + o.H / 2) + ')">' + b.dims[0] + '</text>';
+    // width dimension
+    g += '<path class="dim" d="M' + (o.cx - o.hw) + ' ' + (wy) + ' L' + (o.cx + o.hw) + ' ' + wy + ' M' + (o.cx - o.hw) + ' ' + (wy - 7) + ' l0 14 M' + (o.cx + o.hw) + ' ' + (wy - 7) + ' l0 14"/>';
+    g += '<text class="big" x="' + o.cx + '" y="' + (wy - 14) + '" text-anchor="middle">' + b.dims[1] + '</text>';
+    // rocker / thickness side view (right)
+    var rx = 345, T = (b.T || 2.5) * s * 2.6, nose = o.H * .07, tail = o.H * .03, dBot = '', dDeck = '', N = 40;
+    for (var i = 0; i <= N; i++){
+      var t = i / N, y = oy + t * o.H;
+      var rock = t < .35 ? nose * Math.pow(1 - t / .35, 2) : (t > .7 ? tail * Math.pow((t - .7) / .3, 2) : 0);
+      var th = T * Math.pow(Math.sin(Math.PI * Math.min(Math.max(t, .02), .98)), .55) * (t > .5 ? 1 - (t - .5) * .5 : 1);
+      dBot += (i ? ' L' : 'M') + (rx + rock).toFixed(1) + ' ' + y.toFixed(1);
+      dDeck = ' L' + (rx + rock - th).toFixed(1) + ' ' + y.toFixed(1) + dDeck;
+    }
+    g += '<path class="ln" d="' + dBot + dDeck.replace(/^ L/, ' L') + ' Z"/>';
+    g += '<text x="' + (rx - 10) + '" y="' + (oy - 14) + '" text-anchor="middle" style="font-size:10px;opacity:.6">ROCKER</text>';
+    g += '<text class="big" x="' + (rx + 30) + '" y="' + (oy + o.H * .5) + '" text-anchor="middle" transform="rotate(90 ' + (rx + 30) + ' ' + (oy + o.H * .5) + ')">' + b.dims[2] + '</text>';
+    g += '<text x="' + o.cx + '" y="' + (o.yT + 26) + '" text-anchor="middle" style="font-size:11px;opacity:.7">' + b.name.toUpperCase() + '</text>';
+    return g;
+  }
+  function prepDraw(){
+    var lines = $$('#bpG .ln, #bpG .dim');
+    lines.forEach(function(p){ var L = p.getTotalLength ? p.getTotalLength() : 1000; p.style.strokeDasharray = L + ' ' + L; p.style.strokeDashoffset = reduce ? 0 : L; });
+    $$('#bpG text').forEach(function(t){ t.style.opacity = reduce ? 1 : 0; });
+    return lines;
+  }
+  function drawTimeline(lines){
+    var tl = gsap.timeline({ paused:true });
+    lines.forEach(function(p, i){ tl.to(p, { strokeDashoffset:0, ease:'power1.inOut', duration: i === 0 ? 3 : 1 }, i === 0 ? 0 : '-=0.4'); });
+    tl.to('#bpG text', { opacity:1, stagger:.15, duration:.6 }, '-=0.6');
+    return tl;
+  }
+  function setBoard(i, animate){
+    current = i; var b = REAL[i];
+    $$('.tab', tabsEl).forEach(function(t, j){ t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
+    $('#spL').textContent = b.dims[0]; $('#spW').textContent = b.dims[1]; $('#spT').textContent = b.dims[2];
+    $('#spNote').textContent = b.note;
+    bpG.innerHTML = blueprint(b);
+    var lines = prepDraw();
+    if (!hasGSAP || reduce) return;
+    if (animate){ drawTimeline(lines).timeScale(1.6).play(); }
+  }
+  tabsEl.innerHTML = REAL.map(function(b, i){ return '<button class="tab" role="tab" type="button" aria-controls="blueprint" id="tab-' + b.id + '">' + b.name + '</button>'; }).join('');
+  tabsEl.addEventListener('click', function(e){ var t = e.target.closest('.tab'); if (!t) return; var i = $$('.tab', tabsEl).indexOf(t); if (i !== current){ if (drawTL){ drawTL.scrollTrigger && drawTL.scrollTrigger.kill(); drawTL.kill(); drawTL = null; } setBoard(i, true); } });
+  tabsEl.addEventListener('keydown', function(e){ var n = REAL.length; if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; var i = (current + (e.key === 'ArrowRight' ? 1 : n - 1)) % n; $$('.tab', tabsEl)[i].focus(); $$('.tab', tabsEl)[i].click(); });
+  setBoard(0, false);
+
+  /* ---------- 6. Models grid ---------- */
+  var mgrid = $('#modelGrid'), DL = ['Length', 'Width', 'Thick'];
+  mgrid.innerHTML = MODELS.map(function(m){
+    var art;
+    if (m.custom) art = '<span class="plus" aria-hidden="true">+</span><b>Built around you</b>';
+    else if (m.img) art = '<img class="m-main" src="' + mediaURL(m.img) + '" alt="' + m.alt + '" width="' + m.iw + '" height="1000" loading="lazy" decoding="async">' +
+      (m.img2 ? '<img class="m-alt" src="' + mediaURL(m.img2) + '" alt="" width="' + m.iw2 + '" height="1000" loading="lazy" decoding="async">' : '');
+    else art = boardSVG(m, 'deck', 'pigment');
+    var spec = m.custom ? '' : '<div class="mspec">' + m.dims.map(function(d, i){ return '<div><small>' + DL[i] + '</small>' + (d.indexOf('[') > -1 ? '<b class="ph">' + d + '</b>' : '<b>' + d + '</b>') + '</div>'; }).join('') + '</div>';
+    return '<li class="mcard rv' + (m.custom ? ' mcustom' : '') + (m.img2 ? ' has-alt' : '') + '"><div class="mphoto">' + (m.custom ? '' : '<span class="mtag">' + m.tag + '</span>') + (!m.custom && !m.img ? '<span class="scale">' + (m.drawn ? 'Silhouette indicative' : 'Drawn to scale') + '</span>' : '') + '<div class="mfig">' + art + '</div></div>' +
+      '<div class="mbody"><h3>' + m.name + '</h3>' + spec + (m.custom ? '<p>Any shape, any size. Speak directly to the shaper.</p>' : '<p>' + m.blurb + '</p><div class="rq">Ask Kenny for a quote</div>') +
+      '<a class="btn ' + (m.custom ? 'btn-light' : 'btn-ink') + '" href="#custom" data-shape="' + m.type + '" data-len="' + m.len + '">' + (m.custom ? 'Start a custom board' : 'Order / Custom') + ' <span class="arr" aria-hidden="true">\u2192</span></a></div></li>';
+  }).join('');
+
+  /* ---------- 7. Builder ---------- */
+  var SHAPES = [['short','Shortboard'],['swallow','Fish / swallow'],['mid','Mid-length'],['mal','Malibu'],['gun','Step-up / gun']];
+  var DECKS = [['#F4F1EA','White'],['#BFE3F4','Ice blue'],['#9FCFEA','Light blue'],['#F0DDBF','Sand'],['#F4B48E','Sunset'],['#1B1B1B','Black']];
+  var ACCS = [['#62B5E5','Ice blue'],['#E8794A','Sunset'],['#0A0A0A','Black'],['#0E4D64','Ocean'],['#F2C14E','Sun']];
+  var FINISH = [['tint','Tint'],['pigment','Pigment'],['clear','Clear']];
+  var ABIL = [['beginner','Learning'],['intermediate','Getting there'],['advanced','Ripping']];
+  var WAVES = [['small','Knee–waist'],['mid','Chest–head'],['big','Overhead+']];
+  var build = { shape:'short', deck:DECKS[1][0], acc:ACCS[0][0], finish:'tint', h:178, w:78, abil:'intermediate', waves:'mid' };
+  function radios(el, name, list, sel, isSwatch){
+    el.innerHTML = list.map(function(o){
+      return isSwatch
+        ? '<label class="swatch"><input type="radio" name="' + name + '" value="' + o[0] + '"' + (o[0] === sel ? ' checked' : '') + '><span style="background:' + o[0] + '" title="' + o[1] + '"></span><span class="sr-only">' + o[1] + '</span></label>'
+        : '<label class="chip"><input type="radio" name="' + name + '" value="' + o[0] + '"' + (o[0] === sel ? ' checked' : '') + '><span>' + o[1] + '</span></label>';
+    }).join('');
+    el.addEventListener('change', function(e){ build[name] = e.target.value; render(name === 'shape'); });
+  }
+  // swatch labels render a second span for SR; hide it visually (the .sr-only class) and keep the colour span styled
+  radios($('#shapeChips'), 'shape', SHAPES, build.shape);
+  radios($('#deckSw'), 'deck', DECKS, build.deck, true);
+  radios($('#accSw'), 'acc', ACCS, build.acc, true);
+  radios($('#finishChips'), 'finish', FINISH, build.finish);
+  radios($('#abilChips'), 'abil', ABIL, build.abil);
+  radios($('#waveChips'), 'waves', WAVES, build.waves);
+  $$('.swatch span.sr-only').forEach(function(s){ s.style.cssText = ''; });
+  function nameOf(list, v){ for (var i = 0; i < list.length; i++) if (list[i][0] === v) return list[i][1]; return v; }
+  function ftIn(inches){ var f = Math.floor(inches / 12), i = Math.round(inches - f * 12); if (i === 12){ f++; i = 0; } return f + '\'' + i + '"'; }
+  function recommend(){
+    var hIn = build.h / 2.54, sh = build.shape;
+    var len = { short: hIn - 2, swallow: hIn - 6, mid: Math.max(hIn + 14, 84), mal: Math.max(hIn + 38, 108), gun: hIn + 7 }[sh];
+    if (build.waves === 'small' && sh === 'short') len -= 1;
+    if (build.waves === 'big' && (sh === 'short' || sh === 'gun')) len += 3;
+    var factor = { beginner:.72, intermediate:.48, advanced:.38 }[build.abil] + ({ short:0, swallow:.04, mid:.12, mal:.3, gun:.05 }[sh]);
+    var vol = build.w * factor * ({ small:1.08, mid:1, big:.94 }[build.waves]);
+    var fins = { short:'Thruster', swallow:'Quad', mid:'Twin', mal:'Single / 2+1', gun:'Thruster' }[sh];
+    var note = 'Rough starting guide only. Kenny shapes the final board around you.';
+    if (build.abil === 'beginner' && (sh === 'short' || sh === 'swallow' || sh === 'gun')) note = 'Learning? Kenny may steer you to a mid-length or Malibu to catch more waves.';
+    return { lenIn: len, len: ftIn(len), vol: Math.round(vol) + 'L', fins: fins, note: note };
+  }
+  var faceDeck = $('#faceDeck'), faceBottom = $('#faceBottom'), flip = $('#flip'), side = 0, tiltX = 0, tiltY = 0;
+  function setFlip(){ flip.style.transform = 'rotateX(' + tiltX + 'deg) rotateY(' + (side * 180 + tiltY) + 'deg)'; }
+  function render(bump){
+    var r = recommend(), W = { short:19.5, swallow:20.5, mid:21, mal:22.5, gun:19.5 }[build.shape];
+    var b = { type: build.shape, L: r.lenIn, W: W, deck: build.deck, acc: build.acc, fins: { short:'thruster', swallow:'quad', mid:'twin', mal:'2+1', gun:'thruster' }[build.shape] };
+    faceDeck.innerHTML = boardSVG(b, 'deck', build.finish);
+    faceBottom.innerHTML = boardSVG(b, 'bottom', build.finish);
+    var sv = faceDeck.querySelector('svg'); flip.style.aspectRatio = sv.dataset.w + ' / ' + sv.dataset.h;
+    var rq = reqLen();
+    $('#recLen').textContent = rq ? ftIn(rq) : r.len; $('#recVol').textContent = r.vol; $('#recFins').textContent = r.fins;
+    $('#recNote').textContent = rq ? 'Length set by you (guide says ' + r.len + '). Kenny checks it against your weight and waves.' : r.note;
+    updateShip();
+    $('#deckName').textContent = nameOf(DECKS, build.deck); $('#accName').textContent = nameOf(ACCS, build.acc);
+    if (bump && hasGSAP && !reduce) gsap.fromTo(flip, { scale:.94 }, { scale:1, duration:.7, ease:'elastic.out(1,.6)', clearProps:'scale' });
+  }
+  ['h','w'].forEach(function(k){
+    var inp = $('#' + k + 'In'), out = $('#' + k + 'Val');
+    inp.addEventListener('input', function(){ build[k] = +inp.value; out.textContent = inp.value + (k === 'h' ? ' cm' : ' kg'); render(); });
+  });
+  $('#vDeck').addEventListener('click', function(){ side = 0; tiltY = 0; setFlip(); this.setAttribute('aria-pressed', 'true'); $('#vBottom').setAttribute('aria-pressed', 'false'); });
+  $('#vBottom').addEventListener('click', function(){ side = 1; tiltY = 0; setFlip(); this.setAttribute('aria-pressed', 'true'); $('#vDeck').setAttribute('aria-pressed', 'false'); });
+  // drag to tilt (Haydenshapes-style rotate, kept light: no WebGL)
+  (function(){
+    var el = $('#board3d'), sx = 0, sy = 0, down = false;
+    el.addEventListener('pointerdown', function(e){ if (reduce) return; down = true; sx = e.clientX; sy = e.clientY; flip.style.transition = 'none'; el.style.cursor = 'grabbing'; });
+    window.addEventListener('pointermove', function(e){ if (!down) return; tiltY = Math.max(-40, Math.min(40, (e.clientX - sx) * .35)); tiltX = Math.max(-12, Math.min(12, -(e.clientY - sy) * .08)); setFlip(); });
+    window.addEventListener('pointerup', function(){ if (!down) return; down = false; el.style.cursor = ''; flip.style.transition = '';
+      if (Math.abs(tiltY) > 30){ side = 1 - side; $('#vDeck').setAttribute('aria-pressed', side === 0); $('#vBottom').setAttribute('aria-pressed', side === 1); }
+      tiltX = 0; tiltY = 0; setFlip(); });
+  })();
+  render();
+  // model cards pre-select the shape and length in the builder
+  mgrid.addEventListener('click', function(e){ var a = e.target.closest('a[data-shape]'); if (!a) return;
+    var v = a.dataset.shape; var inp = $('#shapeChips input[value="' + v + '"]'); if (inp){ inp.checked = true; build.shape = v; }
+    $('#fLen').value = a.dataset.len || ''; render(true); });
+
+  /* ---------- Length + shipping estimate ---------- */
+  function reqLen(){ var s = document.getElementById('fLen'); return s && s.value ? +s.value : 0; }
+  function boardLen(){ return reqLen() || recommend().lenIn; }
+  (function(){ var s = $('#fLen'), h = '';
+    for (var i = 60; i <= 132; i++) h += '<option value="' + i + '">' + ftIn(i) + '</option>';
+    s.insertAdjacentHTML('beforeend', h);
+    s.addEventListener('change', function(){ render(); });
+    $('#fShip').addEventListener('change', updateShip);
+  })();
+  function money(n){ return 'A$' + n.toLocaleString('en-AU'); }
+  function shipEstimate(){
+    var zone = ($('#fShip') || {}).value || 'pickup', z = SHIPPING[zone] || SHIPPING.other, L = boardLen();
+    var band = L > LONG_INCHES ? 'long' : 'std', r = z[band];
+    var text = (r[0] === 0 && r[1] === 0) ? 'Free' : (r[0] === r[1] ? money(r[0]) : money(r[0]) + '–' + money(r[1]).replace('A$', ''));
+    var fx = FX_HINT && FX_HINT[zone] && r[1] > 0 ? '≈ ' + FX_HINT[zone][0] + Math.round(r[0] * FX_HINT[zone][1] / 10) * 10 + '–' + Math.round(r[1] * FX_HINT[zone][1] / 10) * 10 + ' (approximate, example rate)' : '';
+    return { zone: zone, label: z.label, band: band, bandLabel: band === 'long' ? 'over 7\'6"' : 'up to 7\'6"', lenIn: L, range: r, text: text, days: z.days, fx: fx };
+  }
+  function updateShip(){
+    var box = document.getElementById('shipBox'); if (!box) return;
+    var e = shipEstimate();
+    $('#shipZone').textContent = e.label + ' · ' + ftIn(e.lenIn) + ' board (' + e.bandLabel + ')';
+    $('#shipCost').textContent = e.text; $('#shipDays').textContent = e.days;
+    var fx = $('#shipFx'); fx.hidden = !e.fx; fx.textContent = e.fx;
+    box.dataset.zone = e.zone; box.dataset.band = e.band; box.dataset.low = e.range[0]; box.dataset.high = e.range[1];
+  }
+  updateShip();
+
+  /* Big-wave button presets the builder: step-up / gun, overhead+ waves */
+  $$('[data-preset="bigwave"]').forEach(function(a){ a.addEventListener('click', function(){
+    var s = $('#shapeChips input[value="gun"]'), w = $('#waveChips input[value="big"]');
+    if (s){ s.checked = true; build.shape = 'gun'; } if (w){ w.checked = true; build.waves = 'big'; }
+    var n = $('#fNotes'); if (n && !n.value) n.value = 'Big-wave board. Heading to: ';
+    render(true);
+  }); });
+
+  /* ---------- Order: GHL webhook → GHL form → email → text / copy ---------- */
+  var form = $('#orderForm'), status = $('#formStatus');
+  function orderData(f){
+    var r = recommend(), e = shipEstimate(), rq = reqLen();
+    var d = {
+      source: 'Godfrey Surfboards website', submitted_at: new Date().toISOString(), page: location.href,
+      name: (f.get('name') || '').trim(), phone: (f.get('phone') || '').trim(), email: (f.get('email') || '').trim(),
+      shape: nameOf(SHAPES, build.shape), deck_colour: nameOf(DECKS, build.deck), accent_colour: nameOf(ACCS, build.acc), finish: nameOf(FINISH, build.finish),
+      height_cm: build.h, weight_kg: build.w, ability: nameOf(ABIL, build.abil), waves: nameOf(WAVES, build.waves),
+      suggested_length: r.len, suggested_volume: r.vol, suggested_fins: r.fins, requested_length: rq ? ftIn(rq) : 'Use the guide',
+      ship_zone: e.zone, ship_zone_label: e.label, freight_band: e.band === 'long' ? 'Long (over 7\'6")' : 'Standard (up to 7\'6")',
+      freight_estimate_aud_low: e.range[0], freight_estimate_aud_high: e.range[1], freight_estimate: e.text + ' (estimate only)', delivery_time: e.days,
+      notes: (f.get('notes') || '').trim(), marketing_consent: f.get('consent') === 'yes' ? 'yes' : 'no',
+      tags: ['website order', 'board order'].concat(e.zone === 'mx' ? ['mexico'] : []).concat(build.shape === 'gun' ? ['big wave'] : [])
+    };
+    d.summary = 'GODFREY CUSTOM BOARD ORDER\n' +
+      'Name: ' + d.name + '\nMobile: ' + (d.phone || '-') + '\nEmail: ' + d.email +
+      '\n\nShape: ' + d.shape + '\nColours: deck ' + d.deck_colour + ', accent ' + d.accent_colour + ', ' + d.finish.toLowerCase() + ' finish' +
+      '\nHeight: ' + d.height_cm + ' cm\nWeight: ' + d.weight_kg + ' kg\nAbility: ' + d.ability + '\nWaves: ' + d.waves +
+      '\nSuggested size (site guide): ' + d.suggested_length + ', ' + d.suggested_volume + ', ' + d.suggested_fins + '\nLength requested: ' + d.requested_length +
+      '\n\nShip to: ' + d.ship_zone_label + ' (' + (e.band === 'long' ? 'long board, over 7\'6"' : 'standard board, up to 7\'6"') + ')\nEstimated freight: ' + d.freight_estimate + '\nEstimated delivery: ' + d.delivery_time +
+      '\nBoard price: call for a quote (Kenny quotes every board)' +
+      '\n\nNotes: ' + (d.notes || '-') + '\nNews & videos opt-in: ' + d.marketing_consent;
+    return d;
+  }
+  function showThanks(opaque){
+    var dep = !isPH(CONFIG.DEPOSIT_PAYMENT_URL) ? '<div class="order-actions"><a class="btn btn-sun" href="' + CONFIG.DEPOSIT_PAYMENT_URL + '" target="_blank" rel="noopener">Pay a deposit to lock in your board →</a></div><p style="font-size:.8rem;opacity:.75;margin-top:6px">Optional. Kenny confirms the final price and freight with you.</p>' : '';
+    status.innerHTML = '<strong>Thanks, Kenny will be in touch within 24 hours.</strong>' + (opaque ? 'If you don’t hear back, text him on <a href="' + telHref + '">0404 258 724</a>.' : 'Check your inbox for a copy.') + dep;
+  }
+  function showFallback(d, lead){
+    var subject = 'Custom board: ' + d.name, body = d.summary;
+    var mail = !isPH(CONFIG.ORDER_EMAIL) ? '<a class="btn btn-light" href="mailto:' + CONFIG.ORDER_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body) + '">Email it</a>' : '';
+    status.innerHTML = (lead ? '<strong>' + lead + '</strong>' : '<strong>Your board order is ready to send.</strong>') +
+      '<div class="order-actions">' + mail + '<a class="btn" href="sms:' + CONFIG.PHONE + '?&body=' + encodeURIComponent(body) + '">Text it to Kenny</a>' +
+      '<button type="button" class="btn" id="copyOrder">Copy it</button></div><pre id="orderSummary">' + body.replace(/</g, '&lt;') + '</pre>';
+    status.dataset.mode = 'fallback';
+    var cp = $('#copyOrder'); cp && cp.addEventListener('click', function(){ (navigator.clipboard ? navigator.clipboard.writeText(body) : Promise.reject()).then(function(){ toast('Copied. Paste it into a text or email to Kenny.'); }, function(){ toast('Select the text below to copy it.'); }); });
+  }
+  function postWebhook(d){
+    var url = CONFIG.GHL_WEBHOOK_URL, json = JSON.stringify(d);
+    return fetch(url, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: json })
+      .then(function(res){ if (!res.ok) throw new Error('http'); return 'ok'; })
+      .catch(function(err){
+        if (err && err.message === 'http') throw err;
+        // CORS-blocked: resend as a simple request. The hook still receives JSON text; the reply is opaque.
+        return fetch(url, { method:'POST', mode:'no-cors', headers:{ 'Content-Type':'text/plain;charset=UTF-8' }, body: json }).then(function(){ return 'opaque'; });
+      });
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = new FormData(form), d = orderData(f);
+    if (!d.name){ status.textContent = 'Please add your name.'; $('#fName').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){ status.textContent = 'Please add a valid email so Kenny can reply.'; $('#fEmail').focus(); return; }
+    status.dataset.mode = '';
+    if (!isPH(CONFIG.GHL_WEBHOOK_URL)){
+      status.textContent = 'Sending your board to Kenny…';
+      postWebhook(d).then(function(mode){ status.dataset.mode = 'webhook-' + mode; showThanks(mode === 'opaque'); })
+        .catch(function(){ showFallback(d, 'That didn’t go through. Send it to Kenny this way instead:'); });
+      return;
+    }
+    if (!isPH(CONFIG.GHL_FORM_URL)){
+      var q = new URLSearchParams({ first_name: d.name, email: d.email, phone: d.phone, message: d.summary });
+      window.open(CONFIG.GHL_FORM_URL + (CONFIG.GHL_FORM_URL.indexOf('?') > -1 ? '&' : '?') + q.toString(), '_blank', 'noopener');
+      showFallback(d, 'Kenny’s order form has opened in a new tab with your board filled in. Press submit there.');
+      status.dataset.mode = 'form';
+      return;
+    }
+    if (!isPH(CONFIG.ORDER_EMAIL)){ window.location.href = 'mailto:' + CONFIG.ORDER_EMAIL + '?subject=' + encodeURIComponent('Custom board: ' + d.name) + '&body=' + encodeURIComponent(d.summary); }
+    showFallback(d);
+  });
+
+  /* ---------- Weekly video (click-to-play, nothing loads until tapped) ---------- */
+  function ytId(s){ var m = String(s).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/); return m ? m[1] : (/^[\w-]{11}$/.test(s) ? s : ''); }
+  function embed(v){
+    var title = (v.title || 'Kenny’s weekly video').replace(/"/g, '&quot;');
+    if (v.type === 'youtube'){ return '<iframe src="https://www.youtube-nocookie.com/embed/' + ytId(v.src) + '?autoplay=1&rel=0&playsinline=1" title="' + title + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'; }
+    if (v.type === 'instagram'){ var u = String(v.src).split('?')[0].replace(/\/?$/, '/') + 'embed'; return '<iframe src="' + u + '" title="' + title + '" allowfullscreen style="background:#fff"></iframe>'; }
+    return '<video src="' + mediaURL(v.src) + '"' + (v.poster ? ' poster="' + mediaURL(v.poster) + '"' : '') + ' controls playsinline autoplay></video>';
+  }
+  function posterOf(v){ return v.poster ? mediaURL(v.poster) : (v.type === 'youtube' && ytId(v.src) ? 'https://i.ytimg.com/vi/' + ytId(v.src) + '/hqdefault.jpg' : ''); }
+  var player = $('#weeklyPlayer'), V = CONFIG.VIDEOS || {}, current = V.latest || {};
+  function setPlayer(v, autoplay){
+    if (!v || !v.src) return;
+    current = v;
+    if (autoplay){ player.innerHTML = embed(v); player.classList.add('playing'); return; }
+    var p = posterOf(v);
+    player.classList.remove('playing');
+    player.innerHTML = (p ? '<img src="' + p + '" alt="" loading="lazy">' : '') + '<button type="button" class="play" id="weeklyPlay" aria-label="Play ' + (v.title || 'this week’s video').replace(/"/g, '&quot;') + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="currentColor"/></svg></button><div class="p-cap"><b>' + (v.title || 'This week’s video') + '</b></div>';
+  }
+  if (current.src) setPlayer(current);
+  player.addEventListener('click', function(e){ if (!e.target.closest('.play')) return; if (current && current.src) setPlayer(current, true); else toast('This week’s video is coming soon. Follow Kenny on Instagram for the latest.'); });
+  (V.previous || []).forEach(function(v, i){
+    var tile = $('#weeklyTiles .vtile[data-i="' + i + '"]'); if (!tile || !v || !v.src) return;
+    var p = posterOf(v); if (p) tile.querySelector('img').src = p;
+    tile.querySelector('.wk').textContent = v.title || tile.querySelector('.wk').textContent.replace(/\[.*\]/, '').trim();
+  });
+  $('#weeklyTiles').addEventListener('click', function(e){
+    var tile = e.target.closest('.vtile'); if (!tile) return; var v = (V.previous || [])[+tile.dataset.i];
+    if (v && v.src){ setPlayer(v, true); player.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block:'center' }); }
+    else toast('More of Kenny’s weekly videos are coming soon.');
+  });
+
+  /* ---------- Reviews (real ones only) ---------- */
+  (function(){
+    var list = REVIEWS.slice(0, 6), g = $('#reviewGrid');
+    if (!list.length){
+      g.innerHTML = REVIEW_SLOTS.map(function(s, n){
+        return '<figure class="review empty-slot rv">' + (s.headline
+          ? '<h3 class="rhead">\u201c' + s.headline + '\u201d</h3><blockquote><span class="ph">[QUOTE + NAME \u2014 from Kenny\u2019s existing testimonials]</span></blockquote>'
+          : '<div class="slot light"><span><b>Photo (optional)</b>Rider ' + (n + 1) + ' with their Godfrey</span></div><blockquote><span class="ph">[PLACEHOLDER: real customer quote, with their OK]</span></blockquote>') +
+          '<figcaption><span class="ph">[NAME \u00b7 TOWN]</span> \u00b7 <span class="ph">[BOARD]</span></figcaption></figure>';
+      }).join('');
+      return;
+    }
+    g.innerHTML = list.map(function(r){
+      var esc = function(s){ return String(s || '').replace(/</g, '&lt;'); };
+      return '<figure class="review rv">' + (r.headline ? '<h3 class="rhead">\u201c' + esc(r.headline) + '\u201d</h3>' : '') + (r.photo ? '<div class="slot"><img src="' + mediaURL(r.photo) + '" alt="' + esc(r.name) + ' with their Godfrey" loading="lazy" decoding="async"></div>' : '') +
+        '<blockquote>“' + esc(r.quote) + '”</blockquote><figcaption>' + esc(r.name) + (r.board ? ' · ' + esc(r.board) : '') + '</figcaption></figure>';
+    }).join('');
+  })();
+  (function(){ var a = $('#googleReview');
+    if (!isPH(CONFIG.GOOGLE_REVIEW_LINK)){ a.href = CONFIG.GOOGLE_REVIEW_LINK; a.target = '_blank'; a.rel = 'noopener'; var ph = a.parentElement.querySelector('.ph'); ph && ph.remove(); }
+    else a.addEventListener('click', function(e){ e.preventDefault(); toast('The Google review link is coming soon.'); });
+  })();
+
+  /* ---------- 8. Shop (GHL store + print on demand) ---------- */
+  $('#shopGrid').innerHTML = SHOP.map(function(it, n){
+    return '<article class="item rv"><div class="art" style="background:#1b2536">' +
+      '<img class="ft" src="' + mediaURL(it.front) + '" alt="' + it.name + ', front (mockup)" loading="lazy" decoding="async" width="800" height="800">' +
+      '<img class="bk" src="' + mediaURL(it.back) + '" alt="' + it.name + ', back with the Godfrey wave logo (mockup)" loading="lazy" decoding="async" width="800" height="800">' +
+      '<span class="mock">Mockup</span><button type="button" class="flipbtn" aria-pressed="false">See back</button></div>' +
+      '<div class="body"><div class="top"><h3>' + it.name + '</h3><span class="price">' + (isPH(it.price) ? '<span class="ph">' + (it.price || '[PRICE]') + '</span>' : it.price) + '</span></div>' +
+      '<fieldset class="sizes"><legend class="sr-only">Size for ' + it.name + '</legend>' + it.sizes.map(function(s, i){ return '<label><input type="radio" name="size' + n + '" value="' + s + '"' + (i === Math.min(1, it.sizes.length - 1) ? ' checked' : '') + '><span>' + s + '</span></label>'; }).join('') + '</fieldset>' +
+      '<a class="btn btn-light" href="' + (isPH(it.link) ? '#shop' : it.link) + '" data-buy="' + it.link + '"' + (isPH(it.link) ? '' : ' target="_blank" rel="noopener"') + '>Buy <span class="arr" aria-hidden="true">→</span></a></div></article>';
+  }).join('');
+  $('#shopGrid').addEventListener('click', function(e){
+    var fb = e.target.closest('.flipbtn') || (e.target.closest('.art') && e.target.closest('.item') && e.target.closest('.art').querySelector('.flipbtn'));
+    if (fb){ var it = fb.closest('.item'), on = !it.classList.contains('flipped'); it.classList.toggle('flipped', on); fb.setAttribute('aria-pressed', on); fb.textContent = on ? 'See front' : 'See back'; return; }
+    var buy = e.target.closest('[data-buy]');
+    if (buy && isPH(buy.dataset.buy)){ e.preventDefault(); toast('The online store is coming soon. Ring Kenny on 0404 258 724 to grab one.'); }
+  });
+
+  /* =================== Motion (GSAP) =================== */
+  if (!hasGSAP){ return; }
+  gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+
+  /* Wordmark always fits the opening it sits in */
+  var wm = $('#wordmark');
+  function fitWord(){
+    wm.style.fontSize = '';
+    var box = wm.parentElement.getBoundingClientRect();
+    var max = Math.max(80, box.width * .96);
+    var w = wm.getBoundingClientRect().width;
+    if (w > max){ wm.style.fontSize = (parseFloat(getComputedStyle(wm).fontSize) * max / w) + 'px'; }
+  }
+  fitWord();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ fitWord(); if (window.ScrollTrigger) ScrollTrigger.refresh(); });
+  window.addEventListener('resize', fitWord);
+
+  /* Real ocean loops: play while on screen, pause off-screen. Still fallback if reduced-motion. */
+  function setupVideos(){
+    var all = $$('video');
+    if (reduce){
+      all.forEach(function(v){ try{ v.pause(); }catch(e){} v.removeAttribute('autoplay'); v.removeAttribute('src'); v.querySelectorAll('source').forEach(function(s){ s.removeAttribute('src'); }); });
+      return;
+    }
+    var lazy = $$('video[data-src-mp4]');
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v = en.target;
+        if (en.isIntersecting){
+          if (v.dataset.srcMp4 && !v.dataset.ready){
+            var s = document.createElement('source'); s.src = v.dataset.srcMp4; s.type = 'video/mp4'; v.appendChild(s);
+            v.dataset.ready = '1'; v.load();
+          }
+          var p = v.play(); if (p && p.catch) p.catch(function(){});
+        } else if (v.dataset.srcMp4) {
+          v.pause();
+        }
+      });
+    }, { rootMargin:'240px 0px' }) : null;
+    lazy.forEach(function(v){ if (io) io.observe(v); });
+    var veil = $('#heroOceanVeil');
+    if (veil){ var p = veil.play(); if (p && p.catch) p.catch(function(){}); }
+    var mode = ($('#heroMediaSwap') || {}).dataset && $('#heroMediaSwap').dataset.heroMode;
+    var barrelVid = $('#heroBarrelVideo');
+    if (barrelVid && mode === 'barrel-video'){ var p2 = barrelVid.play(); if (p2 && p2.catch) p2.catch(function(){}); }
+  }
+  setupVideos();
+
+  window.addEventListener('load', function(){ root.classList.add('loaded'); });
+  setTimeout(function(){ root.classList.add('loaded'); }, 1200);
+
+  var mm = gsap.matchMedia();
+  mm.add({ motion:'(prefers-reduced-motion: no-preference)', still:'(prefers-reduced-motion: reduce)' }, function(ctx){
+    var still = ctx.conditions.still;
+    var stage = $('#stage'), board = $('#heroBoard');
+    if (still){
+      gsap.set('#heroCopy', { autoAlpha:1 }); gsap.set('#hint', { autoAlpha:0 }); gsap.set(board, { autoAlpha:0 });
+      $$('.step').forEach(function(s){ s.classList.add('on'); });
+      $$('.tl-item').forEach(function(s){ s.classList.add('on'); }); gsap.set('#tlLine', { scaleY:1 });
+      return;
+    }
+    /* ---- 1. Hero: scroll-driven zoom / rotation through the real barrel ----
+       Transforms are unitless (scale, rotateX/Y). Board sweep still uses pixel functions. */
+    var wrap = $('#heroBarrelWrap');
+    var swap = $('#heroMediaSwap');
+    function heroOrigin(){
+      var cs = getComputedStyle(swap);
+      return (cs.getPropertyValue('--hero-origin-x').trim() || '36%') + ' ' + (cs.getPropertyValue('--hero-origin-y').trim() || '54%');
+    }
+    gsap.set(wrap, { transformOrigin:heroOrigin(), scale:1.02, rotationY:-7, rotationX:3, force3D:true });
+    var bw = function(){ return board.getBoundingClientRect().width; };
+    var bh = function(){ return board.getBoundingClientRect().height; };
+    gsap.set(board, { autoAlpha:1, x: function(){ return -bw() - 80; }, y: function(){ return stage.clientHeight * .44 - bh() / 2; }, rotation:-6 });
+    var t = gsap.timeline({ defaults:{ ease:'none' }, scrollTrigger:{ trigger:'.hero', start:'top top', end:'bottom bottom', scrub:.9, invalidateOnRefresh:true,
+      onUpdate:function(s){ $('#heroProg').style.transform = 'scaleY(' + s.progress + ')'; },
+      onRefresh:function(){ gsap.set(wrap, { transformOrigin:heroOrigin() }); } } });
+    t.to('#hint', { autoAlpha:0, duration:.4 }, 0)
+     .to('#heroTag', { autoAlpha:0, y:-20, duration:.8 }, .2)
+     .fromTo(wrap,
+        { scale:1.02, rotationY:-7, rotationX:3 },
+        { scale:1.22, rotationY:3, rotationX:-1, duration:5, ease:'none', transformOrigin:heroOrigin }, 0)
+     .to(wrap, { scale:1.38, rotationY:8, rotationX:-2, duration:3.2, ease:'power1.in', transformOrigin:heroOrigin }, 5)
+     .fromTo(board, { x: function(){ return -bw() - 80; }, rotation:-6 },
+                    { x: function(){ return window.innerWidth + 80; }, rotation:4, duration:3.4, ease:'power1.inOut' }, 3.2)
+     .to('#heroWord', { autoAlpha:.42, duration:1 }, 6.2)
+     .fromTo('#heroCopy', { autoAlpha:0, y:40 }, { autoAlpha:1, y:0, duration:1.1, ease:'power2.out' }, 6.4)
+     .to({}, { duration:1.6 });
+
+    /* ---- 2. Marquee: one row of board types, speed + skew follow scroll velocity ---- */
+    var rows = [{ el:$('#mq1'), dir:-1, x:0 }], vel = 0;
+    rows.forEach(function(r){ r.el.innerHTML = r.el.innerHTML + r.el.innerHTML + r.el.innerHTML; r.w = r.el.scrollWidth / 3; if (r.dir > 0) r.x = -r.w; });
+    window.addEventListener('resize', function(){ rows.forEach(function(r){ r.w = r.el.scrollWidth / 3; }); });
+    ScrollTrigger.create({ onUpdate:function(s){ vel = s.getVelocity(); } });
+    rows.forEach(function(r){ r.sk = 0; });
+    gsap.ticker.add(function(time, dt){
+      var sp = 50 + Math.min(Math.abs(vel) * .12, 900), target = gsap.utils.clamp(-9, 9, -vel / 240);
+      rows.forEach(function(r){
+        r.x += r.dir * sp * dt / 1000; if (r.x <= -r.w) r.x += r.w; if (r.x > 0) r.x -= r.w;
+        r.sk += (target * -r.dir - r.sk) * .12;
+        gsap.set(r.el, { x:r.x, skewX:r.sk, force3D:true });
+      });
+      vel *= .92;
+    });
+
+    /* ---- 3. Story ---- */
+    gsap.to('#tlLine', { scaleY:1, ease:'none', scrollTrigger:{ trigger:'#timeline', start:'top 65%', end:'bottom 60%', scrub:.6 } });
+    $$('.tl-item').forEach(function(it){ ScrollTrigger.create({ trigger:it, start:'top 62%', onToggle:function(s){ it.classList.toggle('on', s.isActive || s.progress === 1); }, end:'max' }); });
+    var fifty = { v:0 }; var fEl = $('#fifty'); fEl.textContent = '0';
+    gsap.to(fifty, { v:50, duration:2.2, ease:'power3.out', scrollTrigger:{ trigger:'.fifty', start:'top 85%', once:true }, onUpdate:function(){ fEl.textContent = Math.round(fifty.v); } });
+    gsap.fromTo('#storyPhoto', { clipPath:'inset(12% 12% 12% 12% round 26px)' }, { clipPath:'inset(0% 0% 0% 0% round 26px)', ease:'none', scrollTrigger:{ trigger:'#storyPhoto', start:'top 90%', end:'top 30%', scrub:.6 } });
+
+    /* ---- 4. Shape: first board draws on scroll ---- */
+    drawTL = drawTimeline($$('#bpG .ln, #bpG .dim'));
+    drawTL.scrollTrigger = ScrollTrigger.create({ trigger:'#blueprint', start:'top 75%', end:'bottom 70%', scrub:.8, animation:drawTL });
+
+    /* ---- 5. Process ---- */
+    var frames = $$('#procPin .frame'), steps = $$('.step'), dots = $$('.proc-dots i');
+    steps.forEach(function(step, i){
+      ScrollTrigger.create({ trigger:step, start: function(){ return window.innerWidth < 861 ? 'top 72%' : 'top 55%'; }, end: function(){ return window.innerWidth < 861 ? 'bottom 72%' : 'bottom 55%'; }, onToggle:function(s){ if (!s.isActive) return;
+        steps.forEach(function(x, j){ x.classList.toggle('on', j === i); }); frames.forEach(function(f, j){ f.classList.toggle('on', j <= i); }); dots.forEach(function(d, j){ d.classList.toggle('on', j === i); }); } });
+    });
+
+    /* ---- Big wave: slow parallax on the photo ---- */
+    gsap.fromTo('#bwImg', { yPercent:-5 }, { yPercent:5, ease:'none', scrollTrigger:{ trigger:'.bw-photo', start:'top bottom', end:'bottom top', scrub:.6 } });
+
+    /* ---- v5: board art parallax (decorative; reduced motion returns earlier, so these stay still) ---- */
+    $$('.art-layer .bd[data-par]').forEach(function(el){
+      var s = parseFloat(el.dataset.par) || 0; if (!s) return;
+      gsap.fromTo(el, { yPercent:-s }, { yPercent:s, ease:'none', scrollTrigger:{ trigger:el.closest('section'), start:'top bottom', end:'bottom top', scrub:.7 } });
+    });
+    $$('.quiver .bd').forEach(function(el){
+      var s = parseFloat(el.dataset.par) || 0;
+      gsap.fromTo(el, { yPercent:s * 3.2 }, { yPercent:-s * 3.2, ease:'none', scrollTrigger:{ trigger:'#quiver', start:'top bottom', end:'bottom top', scrub:.6 } });
+    });
+    (function(){ var row = $('.drift .drow'); if (!row) return;
+      gsap.fromTo(row, { x:0 }, { x:function(){ return -Math.max(0, row.scrollWidth - window.innerWidth + 40); }, ease:'none',
+        scrollTrigger:{ trigger:'#drift', start:'top bottom', end:'bottom top', scrub:.6, invalidateOnRefresh:true } });
+    })();
+
+    /* ---- Reveals ---- */
+    $$('.rv').forEach(function(el){ gsap.to(el, { opacity:1, y:0, duration:1, ease:'power3.out', scrollTrigger:{ trigger:el, start:'top 88%', once:true } }); });
+    $$('.h2').forEach(function(h){ gsap.from(h, { yPercent:30, opacity:0, duration:1.1, ease:'power3.out', scrollTrigger:{ trigger:h, start:'top 90%', once:true } }); });
+    $$('.grid6 a').forEach(function(a, i){ gsap.from(a, { y:50, opacity:0, duration:.9, delay:(i % 6) * .07, ease:'power3.out', scrollTrigger:{ trigger:'.grid6', start:'top 85%', once:true } }); });
+  });
+
+  /* ---- Scroll colour shift on the #page wrapper (sand → ocean → sunset → night) ---- */
+  $$('#page [data-bg]').forEach(function(sec){
+    ScrollTrigger.create({ trigger:sec, start:'top 55%', end:'bottom 55%', onToggle:function(s){ if (s.isActive) gsap.to(page, { backgroundColor:sec.dataset.bg, color:sec.dataset.fg, duration: reduce ? 0 : .9, ease:'power2.out', overwrite:'auto' }); } });
+  });
+  window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>
