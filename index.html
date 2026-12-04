@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex,nofollow">
 <title>Godfrey Surfboards | Custom handshaped surfboards by Ken Godfrey, Gold Coast</title>
 <meta name="description" content="Custom surfboards, 100% hand-shaped by Ken Godfrey on the Gold Coast. Shaper to the big brands, big wave specialist, 50 years in the shaping bay. Speak directly to the shaper.">
 <meta name="theme-color" content="#0B1320">
@@ -23,11 +23,12 @@
 </script>
 <style>
 /* =====================================================================
-   GODFREY SURFBOARDS · v6  (v2, v3, v4 and v5 kept alongside)
+   GODFREY SURFBOARDS · v6b  (v2, v3, v4, v5 and v6 kept alongside)
+   v6b: the post-hero kinetic marquee is removed (Brant, 4 Dec 2026 — the scrolling word
+   wall on the second screen felt too busy). Hero → credibility strip → story.
    v6: the closing GODFREY wordmark is shown in full, in colour (ice → gold gradient),
-   sized so it never clips at 360–1440px. The post-hero marquee keeps one row of big moving
-   board-type words; the second row of specs/slogans is removed (it sat next to the credibility
-   strip and nobody would read it). Hero → credibility strip → clean marquee → story.
+   sized so it never clips at 360–1440px. The post-hero marquee had been reduced to one
+   row of board-type words (the second row of specs/slogans was already gone).
    v5 positioning (Kenny's own words, 3 Dec 2026): shaper to the big brands in the shops; shaper for a major Hawaiian
    label in Australia (all the classic Hawaiian shapes); Big Wave Specialist; every Godfrey 100% hand-shaped.
    NO BRAND IS NAMED on purpose: Kenny has not OK'd naming any brand. Keep it that way until he does.
@@ -209,14 +210,6 @@ button,input,textarea,select{font:inherit;color:inherit}
 .community .ocean-veil{background:linear-gradient(180deg,rgba(11,19,32,.7),rgba(8,16,24,.88))}
 .pending-ok,.slot .pending-ok{position:absolute;left:auto;right:10px;top:10px;z-index:2;max-width:none;background:rgba(255,229,138,.92);color:#3B2F00;font-size:.55rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:5px;white-space:nowrap}
 .credits{font-size:.7rem;opacity:.45;margin-top:10px;max-width:62em;line-height:1.5}
-
-/* ------------ 2. MARQUEE ------------ */
-.marquee{padding:clamp(22px,4vw,40px) 0;overflow:hidden;border-block:1px solid color-mix(in srgb,currentColor 14%,transparent)}
-.mq{display:flex;width:max-content;will-change:transform}
-.mq span{font-family:var(--head);font-weight:850;font-stretch:120%;text-transform:uppercase;font-size:clamp(2rem,6vw,5rem);line-height:1.05;letter-spacing:-.03em;padding-right:.45em;white-space:nowrap;display:flex;align-items:center;gap:.45em}
-.mq span::after{content:"";width:.42em;height:.42em;background:var(--sunset);border-radius:50%;flex:none}
-.mq.two span{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;letter-spacing:-.01em;opacity:.8;font-size:clamp(1.5rem,3.6vw,3rem)}
-.mq.two span::after{background:var(--ice);width:.28em;height:.28em}
 
 /* ------------ 3. STORY ------------ */
 .story{padding:clamp(90px,12vw,170px) 0}
@@ -780,11 +773,6 @@ button,input,textarea,select{font:inherit;color:inherit}
       <li><a href="tel:+61404258724"><b>Speak directly to the shaper</b><span>Ring Kenny on 0404 258 724</span></a></li>
     </ul>
   </div>
-</section>
-
-<!-- ================= 2. KINETIC MARQUEE ================= -->
-<section class="marquee" data-bg="#EFE6D6" data-fg="#111214" aria-label="Board types">
-  <div class="mq" id="mq1"><span>Shortboards</span><span>Fish</span><span>Mid-lengths</span><span>Longboards</span><span>Step-ups</span><span>Guns</span><span>Big-wave guns</span><span>Mexico</span><span>Malibus</span></div>
 </section>
 
 <!-- ================= 3. STORY ================= -->
@@ -1840,22 +1828,6 @@ var MODELS = [
      .to('#heroWord', { autoAlpha:.42, duration:1 }, 6.2)
      .fromTo('#heroCopy', { autoAlpha:0, y:40 }, { autoAlpha:1, y:0, duration:1.1, ease:'power2.out' }, 6.4)
      .to({}, { duration:1.6 });
-
-    /* ---- 2. Marquee: one row of board types, speed + skew follow scroll velocity ---- */
-    var rows = [{ el:$('#mq1'), dir:-1, x:0 }], vel = 0;
-    rows.forEach(function(r){ r.el.innerHTML = r.el.innerHTML + r.el.innerHTML + r.el.innerHTML; r.w = r.el.scrollWidth / 3; if (r.dir > 0) r.x = -r.w; });
-    window.addEventListener('resize', function(){ rows.forEach(function(r){ r.w = r.el.scrollWidth / 3; }); });
-    ScrollTrigger.create({ onUpdate:function(s){ vel = s.getVelocity(); } });
-    rows.forEach(function(r){ r.sk = 0; });
-    gsap.ticker.add(function(time, dt){
-      var sp = 50 + Math.min(Math.abs(vel) * .12, 900), target = gsap.utils.clamp(-9, 9, -vel / 240);
-      rows.forEach(function(r){
-        r.x += r.dir * sp * dt / 1000; if (r.x <= -r.w) r.x += r.w; if (r.x > 0) r.x -= r.w;
-        r.sk += (target * -r.dir - r.sk) * .12;
-        gsap.set(r.el, { x:r.x, skewX:r.sk, force3D:true });
-      });
-      vel *= .92;
-    });
 
     /* ---- 3. Story ---- */
     gsap.to('#tlLine', { scaleY:1, ease:'none', scrollTrigger:{ trigger:'#timeline', start:'top 65%', end:'bottom 60%', scrub:.6 } });
