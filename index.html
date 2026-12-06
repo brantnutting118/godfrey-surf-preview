@@ -1910,5 +1910,49 @@ var MODELS = [
 })();
 </script>
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b14cf71402bee3d25198921"></script>
+
+<script>
+/* Keep the open chat below the site header, and hide the closed teaser on small screens
+   so it does not cover the hero "Scroll" hint. */
+(function () {
+  var STYLE_ID = 'godfrey-finn-fit';
+  var BOTTOM = 20;
+  var GAP = 12;
+  function navOffset() {
+    var nav = document.querySelector('.nav');
+    var h = nav ? Math.ceil(nav.getBoundingClientRect().height) : 68;
+    return h + GAP;
+  }
+  function apply() {
+    var host = document.querySelector('chat-widget');
+    if (!host || !host.shadowRoot) return false;
+    var root = host.shadowRoot;
+    var style = root.getElementById(STYLE_ID);
+    if (!style) {
+      style = document.createElement('style');
+      style.id = STYLE_ID;
+      root.appendChild(style);
+    }
+    var top = navOffset();
+    style.textContent =
+      '#lc_text-widget.lc_text-widget--active{' +
+        'top:' + top + 'px !important;' +
+        'bottom:' + BOTTOM + 'px !important;' +
+        'height:auto !important;' +
+        'max-height:none !important;' +
+      '}' +
+      '@media (max-width: 700px){' +
+        '.lc_text-widget--prompt{display:none !important;}' +
+      '}';
+    return true;
+  }
+  var tries = 0;
+  var timer = setInterval(function () {
+    if (apply() || ++tries > 80) clearInterval(timer);
+  }, 250);
+  window.addEventListener('resize', apply);
+  window.addEventListener('load', apply);
+})();
+</script>
 </body>
 </html>
