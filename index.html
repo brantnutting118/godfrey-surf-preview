@@ -1877,5 +1877,38 @@ var MODELS = [
   window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
 })();
 </script>
+
+<!-- Finn chat widget (Godfrey Surfboards - Demo Chat). Reset first so each page load starts a fresh chat, then load the widget. -->
+<script>
+/* Godfrey preview: start every page load with a fresh, empty chat widget.
+   Clears the LeadConnector chat widget's saved visitor/conversation before the widget loads. */
+(function () {
+  function resetChat() {
+    try {
+      [window.localStorage, window.sessionStorage].forEach(function (store) {
+        Object.keys(store).forEach(function (k) {
+          if (/lead-connecter|leadconnector|live-widget|chat-widget/i.test(k)) store.removeItem(k);
+        });
+      });
+      // visitor cookie the widget uses to recognise a returning visitor
+      var host = location.hostname.split('.');
+      for (var i = 0; i < host.length - 1; i++) {
+        var d = host.slice(i).join('.');
+        document.cookie = 'msgsndr_id=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + d;
+        document.cookie = 'msgsndr_id=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + d;
+      }
+      document.cookie = 'msgsndr_id=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+    } catch (e) {}
+  }
+  resetChat();
+  // Back/forward button restores the page from memory (bfcache): reload so the widget starts clean.
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) { resetChat(); location.reload(); }
+  });
+  // Also clear when the page is closed or navigated away, so a returning visitor never sees the old chat.
+  window.addEventListener('pagehide', resetChat);
+})();
+</script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b14cf71402bee3d25198921"></script>
 </body>
 </html>
